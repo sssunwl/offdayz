@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-11-30T05:41:19Z",
+ "generated_at": "2026-12-01T13:39:48Z",
  "max_age_days": 4,
  "source_note": "Aviasales 用戶近期搜到嘅價格快取，唔係即時報價；實際以訂購頁為準。",
  "stats": {
-  "kept": 82,
+  "kept": 98,
   "items": {
-   "ok": 325,
-   "expired": 124,
-   "blocked_gate": 130
+   "ok": 398,
+   "expired": 106,
+   "blocked_gate": 150
   },
-  "observed_age_days_p50": 3,
+  "observed_age_days_p50": 2,
   "observed_age_days_p90": 6
  },
  "deals": [
@@ -38,12 +38,12 @@
     "url": "https://www.aviasales.com/search/HKG0712FUK1?t=UO17966589001796673600000185HKGFUK_23e05715609925261a8e9bbc51210dae_10104&search_date=27112026&expected_price_uuid=01a21d15-b56f-8031-69e7-da8d68dfe494&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Kdx3n194ko8O2UiSdmkSVw&expected_price_source=share&expected_price_currency=hkd&expected_price=963"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2026-12"
   },
   {
-   "id": "f-HKG-FUK-2027-01-27-one_way",
+   "id": "f-HKG-FUK-2027-01-05-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -51,10 +51,39 @@
    "dest_name": "福岡",
    "origin_airport": "HKG",
    "dest_airport": "FUK",
-   "depart": "2027-01-27",
+   "depart": "2027-01-05",
    "return": null,
    "trip": "one_way",
-   "price": 898,
+   "price": 969,
+   "currency": "HKD",
+   "airline": "UO",
+   "airline_name": "香港快運",
+   "flight_number": "UO638",
+   "stops": 0,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Kupi.com",
+    "url": "https://www.aviasales.com/search/HKG0501FUK1?t=UO17991537001799168400000185HKGFUK_48319bda1cb9d1e68393fa41b781f2b5_10246&search_date=01122026&expected_price_uuid=01a231b2-921b-8031-6e85-7307d5bb1449&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JJscOPx06Y0jZoGMJwPSdA&expected_price_source=share&expected_price_currency=hkd&expected_price=969"
+   },
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2027-01"
+  },
+  {
+   "id": "f-HKG-FUK-2027-03-17-one_way",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "FUK",
+   "dest_name": "福岡",
+   "origin_airport": "HKG",
+   "dest_airport": "FUK",
+   "depart": "2027-03-17",
+   "return": null,
+   "trip": "one_way",
+   "price": 894,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
@@ -64,12 +93,12 @@
    "source": {
     "name": "Aviasales",
     "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/HKG2701FUK1?t=UO18010653001801080000000185HKGFUK_ce1060a1ca9ff621a5ff815f332cbbe9_9427&search_date=27112026&expected_price_uuid=01a21aca-532c-8030-2850-153d99c67851&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Kdx3n194ko8O2UiSdmkSVw&expected_price_source=share&expected_price_currency=hkd&expected_price=898"
+    "url": "https://www.aviasales.com/search/HKG1703FUK1?t=UO18052989001805313600000185HKGFUK_916861ab9a950d68e6126574339ce0d1_9388&search_date=01122026&expected_price_uuid=01a23021-fe15-8030-aa00-eb3a1028556e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Kdx3n194ko8O2UiSdmkSVw&expected_price_source=share&expected_price_currency=hkd&expected_price=894"
    },
-   "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-01T15:59:59Z",
-   "month": "2027-01"
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2027-03"
   },
   {
    "id": "f-HKG-FUK-2027-04-10-one_way",
@@ -96,12 +125,12 @@
     "url": "https://www.aviasales.com/search/HKG1004FUK1?t=UO18073605001807376400000205HKGFUK_3a76965a3aea2181357e05c707fd3dda_12335&search_date=28112026&expected_price_uuid=01a22395-361a-8031-6d0c-261c7a657a1d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZuBUPPh1NeGhgYkieEXNeg&expected_price_source=share&expected_price_currency=hkd&expected_price=1182"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-04"
   },
   {
-   "id": "f-HKG-FUK-2027-02-17-2027-02-26-round_trip",
+   "id": "f-HKG-FUK-2026-12-21-2026-12-31-round_trip",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -109,10 +138,10 @@
    "dest_name": "福岡",
    "origin_airport": "HKG",
    "dest_airport": "FUK",
-   "depart": "2027-02-17",
-   "return": "2027-02-26",
+   "depart": "2026-12-21",
+   "return": "2026-12-31",
    "trip": "round_trip",
-   "price": 1707,
+   "price": 3030,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
@@ -121,12 +150,41 @@
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/HKG1702FUK26021?t=UO18028329001802847900000190HKGFUK18036294001803639900000235FUKHKG_71b843657f44aa64f832551cc4649e01_17907&search_date=26112026&expected_price_uuid=01a21790-b782-8031-679b-2681b61db5ee&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=MfSMeO7ijJ7JecD2G_jOQg&expected_price_source=share&expected_price_currency=hkd&expected_price=1707"
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/HKG2112FUK31121?t=UO17978217001797837000000195HKGFUK17987046001798715100000235FUKHKG_141f587a7d21f47962a9a480c48f2714_31825&search_date=01122026&expected_price_uuid=01a23090-14d9-8040-a020-888b8b929948&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1dl2UX75QTPYQskPhlDnaw&expected_price_source=share&expected_price_currency=hkd&expected_price=3030"
    },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2026-12"
+  },
+  {
+   "id": "f-HKG-FUK-2027-02-06-2027-02-10-round_trip",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "FUK",
+   "dest_name": "福岡",
+   "origin_airport": "HKG",
+   "dest_airport": "FUK",
+   "depart": "2027-02-06",
+   "return": "2027-02-10",
+   "trip": "round_trip",
+   "price": 4323,
+   "currency": "HKD",
+   "airline": "PR",
+   "airline_name": "PR",
+   "flight_number": "PR311",
+   "stops": 1,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Vayama",
+    "url": "https://www.aviasales.com/search/HKG0602FUK10021?t=UO18019545001802010300000870HKGMNLFUK18022470001802257500000235FUKHKG_096585cd07cff99b04ffe78dd9af94e4_45415&search_date=29112026&expected_price_uuid=01a227fd-0f0c-8040-a38c-f182830a397c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x0ekb_DPrDEJTAtKkIDcSA&expected_price_source=share&expected_price_currency=hkd&expected_price=4323"
+   },
+   "observed_on": "2026-11-29",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-02"
   },
   {
@@ -154,12 +212,12 @@
     "url": "https://www.aviasales.com/search/HKG2912NGO1?t=UO17985573001798573500000210HKGNGO_a0e5c864ec96bc944a2894ee32a98369_11126&search_date=28112026&expected_price_uuid=01a22387-5aa2-8031-6a6e-e7b0e176b5fc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=820vcCK9SGARPQrRwysGZA&expected_price_source=share&expected_price_currency=hkd&expected_price=1066"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2026-12"
   },
   {
-   "id": "f-HKG-NGO-2026-12-01-2026-12-03-round_trip",
+   "id": "f-HKG-NGO-2026-12-06-2026-12-07-round_trip",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -167,24 +225,24 @@
    "dest_name": "名古屋",
    "origin_airport": "HKG",
    "dest_airport": "NGO",
-   "depart": "2026-12-01",
-   "return": "2026-12-03",
+   "depart": "2026-12-06",
+   "return": "2026-12-07",
    "trip": "round_trip",
-   "price": 1989,
+   "price": 3083,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
    "flight_number": "UO684",
    "stops": 0,
-   "return_stops": 0,
+   "return_stops": 1,
    "source": {
     "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/HKG0112NGO03121?t=UO17961381001796154300000210HKGNGO17963304001796344200000290NGOHKG_1ef84b6a380b969e4927eb8e129c4272_20861&search_date=28112026&expected_price_uuid=01a22191-9b2e-8031-6287-b09cfbd033d8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=imQO48O6oryAZgJJfBwisQ&expected_price_source=share&expected_price_currency=hkd&expected_price=1989"
+    "agency": "Vayama",
+    "url": "https://www.aviasales.com/search/HKG0612NGO07121?t=IT17965701001796586300000210HKGNGO17966724001796730600001030NGOKHHHKG_cae6709d95d0d6896ae637f64269076d_32483&search_date=30112026&expected_price_uuid=01a22ab7-deb8-8040-6d9f-c41d0349394a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y8EjhyJhT5j6iL0T6UuFpg&expected_price_source=share&expected_price_currency=hkd&expected_price=3083"
    },
-   "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -212,7 +270,7 @@
     "url": "https://www.aviasales.com/search/HKG0912OKA1?t=HB17968092001796821800000150HKGOKA_abfe5e0462331f340719d32cb9e15e3a_8071&search_date=30112026&expected_price_uuid=01a22ab8-75f2-8030-a152-4b77dc6decbc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR1%7CTBC0&itinerary_key=drgy3JTu06nJBYpdqKfEjA&expected_price_source=share&expected_price_currency=hkd&expected_price=766"
    },
    "observed_on": "2026-11-30",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
@@ -241,12 +299,12 @@
     "url": "https://www.aviasales.com/search/HKG2401OKA1?t=UO18007758001800788400000150HKGOKA_e10ce419a5035ff5a6369d1943a3e208_8483&search_date=28112026&expected_price_uuid=01a2229f-8d0f-8031-223b-38c00445fb1a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9akY0yq5aWFBQSXGwaIhmA&expected_price_source=share&expected_price_currency=hkd&expected_price=813"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-HKG-OKA-2027-02-18-one_way",
+   "id": "f-HKG-OKA-2027-02-22-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -254,24 +312,24 @@
    "dest_name": "沖繩",
    "origin_airport": "HKG",
    "dest_airport": "OKA",
-   "depart": "2027-02-18",
+   "depart": "2027-02-22",
    "return": null,
    "trip": "one_way",
-   "price": 951,
+   "price": 763,
    "currency": "HKD",
-   "airline": "HX",
-   "airline_name": "香港航空",
-   "flight_number": "HX682",
+   "airline": "UO",
+   "airline_name": "香港快運",
+   "flight_number": "UO820",
    "stops": 0,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG1802OKA1?t=HX18029703001802982600000145HKGOKA_fcb5db0a67b70f7d5427aa933cf1a898_9969&search_date=26112026&expected_price_uuid=01a21890-0e8c-8030-a3a4-e7429e9bf2a6&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=tVBb6QFV1vNMR_W5RkvPEQ&expected_price_source=share&expected_price_currency=hkd&expected_price=951"
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/HKG2202OKA1?t=UO18032814001803294000000150HKGOKA_83f8268379a16f0267379ecb45565b19_8026&search_date=30112026&expected_price_uuid=01a22d98-95d7-8030-681f-e2811390feb4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9akY0yq5aWFBQSXGwaIhmA&expected_price_source=share&expected_price_currency=hkd&expected_price=763"
    },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-02"
   },
   {
@@ -299,7 +357,7 @@
     "url": "https://www.aviasales.com/search/HKG0903OKA1?t=UO18046074001804620000000150HKGOKA_d7e50b0fbd7436b199559cfc517fca78_8727&search_date=27112026&expected_price_uuid=01a21ec0-d6af-8031-63a6-f4c9add29a7e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbgg22mfQgJt8nnDDDE_Ag&expected_price_source=share&expected_price_currency=hkd&expected_price=832"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-03"
   },
@@ -328,7 +386,7 @@
     "url": "https://www.aviasales.com/search/HKG2304OKA1?t=UO18084636001808476500000155HKGOKA_b283e79e2742d345a0b040dcc100f724_10686&search_date=27112026&expected_price_uuid=01a21ec1-fd9f-8031-29a9-0e178d9ac386&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=ooGC-6wKAIg2ap6_pa9e4A&expected_price_source=share&expected_price_currency=hkd&expected_price=1019"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-04"
   },
@@ -357,7 +415,7 @@
     "url": "https://www.aviasales.com/search/HKG0812OKA11121?t=UO17967450001796757600000150HKGOKA17969901001796997300000180OKAHKG_4700e70bb09cf17f79045a6cff3aa312_15380&search_date=29112026&expected_price_uuid=01a2270f-deb6-8030-e847-576bdb7ad648&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-fhhBn3c7KtL1jsiooy3Nw&expected_price_source=share&expected_price_currency=hkd&expected_price=1464"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2026-12"
   },
@@ -386,12 +444,12 @@
     "url": "https://www.aviasales.com/search/HKG1601OKA21011?t=UO18001146001800127200000150HKGOKA18005325001800539700000180OKAHKG_d5acba0206769208b6b46130e28840ec_16259&search_date=29112026&expected_price_uuid=01a227b4-c16f-8040-28df-b18b387a979b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9BsFuFysRLRDu8B-pG6ucw&expected_price_source=share&expected_price_currency=hkd&expected_price=1548"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-HKG-OKA-2027-04-17-2027-04-22-round_trip",
+   "id": "f-HKG-OKA-2027-04-15-2027-04-28-round_trip",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -399,10 +457,10 @@
    "dest_name": "沖繩",
    "origin_airport": "HKG",
    "dest_airport": "OKA",
-   "depart": "2027-04-17",
-   "return": "2027-04-22",
+   "depart": "2027-04-15",
+   "return": "2027-04-28",
    "trip": "round_trip",
-   "price": 1861,
+   "price": 1927,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
@@ -411,16 +469,45 @@
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/HKG1704OKA22041?t=UO18079719001807985100000160HKGOKA18083937001808400000000165OKAHKG_47ca4b51a30a7a2aed003547650e9a28_19557&search_date=26112026&expected_price_uuid=01a2174d-86a1-8030-23c0-4c492b7fb517&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GrlxJp1kHnrNOeX7Uip6cQ&expected_price_source=share&expected_price_currency=hkd&expected_price=1861"
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/HKG1504OKA28041?t=UO18077991001807812300000160HKGOKA18089121001808918400000165OKAHKG_516b65770eb42d2ae32a3a0cb7ac4025_20247&search_date=01122026&expected_price_uuid=01a22fa2-31c3-8030-eee8-263082d1a088&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R0Pc3LT-YmwfaYP4o7mdIg&expected_price_source=share&expected_price_currency=hkd&expected_price=1927"
    },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2027-04"
   },
   {
-   "id": "f-HKG-KIX-2026-12-29-one_way",
+   "id": "f-HKG-OKA-2027-05-03-2027-05-13-round_trip",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "OKA",
+   "dest_name": "沖繩",
+   "origin_airport": "HKG",
+   "dest_airport": "OKA",
+   "depart": "2027-05-03",
+   "return": "2027-05-13",
+   "trip": "round_trip",
+   "price": 1981,
+   "currency": "HKD",
+   "airline": "UO",
+   "airline_name": "香港快運",
+   "flight_number": "UO824",
+   "stops": 0,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/HKG0305OKA13051?t=UO18093594001809372600000160HKGOKA18102342001810240500000165OKAHKG_2cf99c7d43fa933a1f701dd434dac703_20780&search_date=27112026&expected_price_uuid=01a21dff-2838-8031-23e5-127dc2e74be5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b0EwM0iiN_UwNwuDAMc-HQ&expected_price_source=share&expected_price_currency=hkd&expected_price=1981"
+   },
+   "observed_on": "2026-11-27",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-01T15:59:59Z",
+   "month": "2027-05"
+  },
+  {
+   "id": "f-HKG-KIX-2026-12-28-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -428,10 +515,10 @@
    "dest_name": "大阪",
    "origin_airport": "HKG",
    "dest_airport": "KIX",
-   "depart": "2026-12-29",
+   "depart": "2026-12-28",
    "return": null,
    "trip": "one_way",
-   "price": 889,
+   "price": 893,
    "currency": "HKD",
    "airline": "HB",
    "airline_name": "大灣區航空",
@@ -441,11 +528,11 @@
    "source": {
     "name": "Aviasales",
     "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG2912OSA1?t=HB17985774001798593600000210HKGKIX_6609772efe34383355667500075ee502_9371&search_date=30112026&expected_price_uuid=01a22a9c-688d-8030-e8ce-db085915f748&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=fTJ1NN8RDDO3VYUw-iD8Lw&expected_price_source=share&expected_price_currency=hkd&expected_price=889"
+    "url": "https://www.aviasales.com/search/HKG2812OSA1?t=HB17984817001798497900000210HKGKIX_0681af9d029ab598f09c7f1d067e6fc5_9379&search_date=01122026&expected_price_uuid=01a22f61-e958-8031-24f1-9f108956abf9&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=hkaGGCNG0-r64KOeAxsR1Q&expected_price_source=share&expected_price_currency=hkd&expected_price=893"
    },
-   "observed_on": "2026-11-30",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-04T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -460,7 +547,7 @@
    "depart": "2027-01-01",
    "return": null,
    "trip": "one_way",
-   "price": 896,
+   "price": 899,
    "currency": "HKD",
    "airline": "HB",
    "airline_name": "大灣區航空",
@@ -470,15 +557,15 @@
    "source": {
     "name": "Aviasales",
     "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG0101OSA1?t=HB17988366001798852800000210HKGKIX_10ae18beb59d9ac806b56480e28bb787_9410&search_date=29112026&expected_price_uuid=01a227c1-e69e-8031-2714-349f43d6ecda&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=fTJ1NN8RDDO3VYUw-iD8Lw&expected_price_source=share&expected_price_currency=hkd&expected_price=896"
+    "url": "https://www.aviasales.com/search/HKG0101OSA1?t=HB17988366001798852800000210HKGKIX_10ae18beb59d9ac806b56480e28bb787_9446&search_date=01122026&expected_price_uuid=01a22f64-0d1b-8030-69f2-4c3068da77d0&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=fTJ1NN8RDDO3VYUw-iD8Lw&expected_price_source=share&expected_price_currency=hkd&expected_price=899"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-HKG-KIX-2027-02-24-one_way",
+   "id": "f-HKG-KIX-2027-02-21-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -486,24 +573,24 @@
    "dest_name": "大阪",
    "origin_airport": "HKG",
    "dest_airport": "KIX",
-   "depart": "2027-02-24",
+   "depart": "2027-02-21",
    "return": null,
    "trip": "one_way",
-   "price": 998,
+   "price": 1021,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
-   "flight_number": "UO862",
+   "flight_number": "UO688",
    "stops": 0,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/HKG2402OSA1?t=UO18034839001803500400000215HKGKIX_a907b0b97a6c89cf1d1ab2d4070f926f_10472&search_date=28112026&expected_price_uuid=01a21fad-3ba3-8030-ef33-2a31f2efe137&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bBgb1yrbb6FCcayYgxA1Ag&expected_price_source=share&expected_price_currency=hkd&expected_price=998"
+    "agency": "Kupi.com",
+    "url": "https://www.aviasales.com/search/HKG2102OSA1?t=UO18032211001803237600000215HKGKIX_756625555ee6da2f85fa72c37bc9be99_10729&search_date=01122026&expected_price_uuid=01a23016-6639-8030-6a3e-a18eb1e41b68&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=PtappnngmMsWUAK2IsV2hA&expected_price_source=share&expected_price_currency=hkd&expected_price=1021"
    },
-   "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-02T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2027-02"
   },
   {
@@ -531,12 +618,12 @@
     "url": "https://www.aviasales.com/search/HKG0703OSA1?t=UO18044307001804447200000215HKGKIX_1934dde2b49c1a0054d28fd59f1bf67a_10392&search_date=29112026&expected_price_uuid=01a22523-53a7-8040-60e1-3d55088868bb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PtappnngmMsWUAK2IsV2hA&expected_price_source=share&expected_price_currency=hkd&expected_price=996"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-03"
   },
   {
-   "id": "f-HKG-KIX-2027-04-10-one_way",
+   "id": "f-HKG-KIX-2027-04-01-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -544,10 +631,10 @@
    "dest_name": "大阪",
    "origin_airport": "HKG",
    "dest_airport": "KIX",
-   "depart": "2027-04-10",
+   "depart": "2027-04-01",
    "return": null,
    "trip": "one_way",
-   "price": 1279,
+   "price": 1504,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
@@ -557,15 +644,15 @@
    "source": {
     "name": "Aviasales",
     "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/HKG1004OSA1?t=UO18073689001807386000000225HKGKIX_31351f2c56013a283c6dc7aed8c77112_13430&search_date=27112026&expected_price_uuid=01a21ac3-916d-8030-2d8b-321bbd730163&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EJq_1xHOJ1hEzQGXlqASXw&expected_price_source=share&expected_price_currency=hkd&expected_price=1279"
+    "url": "https://www.aviasales.com/search/HKG0104OSA1?t=UO18065913001806608400000225HKGKIX_9725f89c801095818b0694600b5cd4e1_15816&search_date=30112026&expected_price_uuid=01a22c64-8b83-8030-abbf-db7a4b206574&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EJq_1xHOJ1hEzQGXlqASXw&expected_price_source=share&expected_price_currency=hkd&expected_price=1504"
    },
-   "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-01T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-04"
   },
   {
-   "id": "f-HKG-KIX-2026-12-26-2026-12-29-round_trip",
+   "id": "f-HKG-KIX-2027-05-14-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -573,24 +660,53 @@
    "dest_name": "大阪",
    "origin_airport": "HKG",
    "dest_airport": "KIX",
-   "depart": "2026-12-26",
-   "return": "2026-12-29",
-   "trip": "round_trip",
-   "price": 3148,
+   "depart": "2027-05-14",
+   "return": null,
+   "trip": "one_way",
+   "price": 1499,
    "currency": "HKD",
-   "airline": "BR",
-   "airline_name": "長榮",
-   "flight_number": "BR872",
-   "stops": 1,
-   "return_stops": 1,
+   "airline": "MM",
+   "airline_name": "樂桃",
+   "flight_number": "MM68",
+   "stops": 0,
+   "return_stops": null,
    "source": {
     "name": "Aviasales",
     "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG2612OSA29121?t=BR17983140001798365300000795HKGTPEKIX17985756001798628100000935KIXKHHHKG_2128c95ce17b9d4adce31b25327ff3ab_33077&search_date=29112026&expected_price_uuid=01a226b6-5686-8030-61ac-2d754b1917bd&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=5-Wvnjx9zrGi8sOF3q4_5A&expected_price_source=share&expected_price_currency=hkd&expected_price=3148"
+    "url": "https://www.aviasales.com/search/HKG1405OSA1?t=MM18102561001810273500000230HKGKIX_8f61e5e5df6f24e59c350192e9637ed4_15749&search_date=29112026&expected_price_uuid=01a22900-44b5-8030-ed01-bc15d1b6c6c5&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YwnWz0s6X6m3bAiHppZn1g&expected_price_source=share&expected_price_currency=hkd&expected_price=1499"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
+   "month": "2027-05"
+  },
+  {
+   "id": "f-HKG-KIX-2026-12-29-2027-01-08-round_trip",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "OSA",
+   "dest_name": "大阪",
+   "origin_airport": "HKG",
+   "dest_airport": "KIX",
+   "depart": "2026-12-29",
+   "return": "2027-01-08",
+   "trip": "round_trip",
+   "price": 2091,
+   "currency": "HKD",
+   "airline": "UO",
+   "airline_name": "香港快運",
+   "flight_number": "UO688",
+   "stops": 0,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/HKG2912OSA08011?t=UO17985555001798572000000215HKGKIX17994168001799430000000280KIXHKG_3c2b564d56b82318b8c2a05caece7d75_21958&search_date=30112026&expected_price_uuid=01a22b98-12e1-8031-2116-63550399f7e3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Id6y51XgaMXDaSha1iX4eQ&expected_price_source=share&expected_price_currency=hkd&expected_price=2091"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -618,12 +734,12 @@
     "url": "https://www.aviasales.com/search/HKG2101OSA24011?t=UO18005427001800559200000215HKGKIX18007992001800812400000280KIXHKG_aa16405be0c2f687b06decc0d784c385_22079&search_date=27112026&expected_price_uuid=01a21ad8-983f-8030-e940-96977a66b790&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0JtBQcJ856T05ALznITVsQ&expected_price_source=share&expected_price_currency=hkd&expected_price=2103"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-HKG-KIX-2027-02-17-2027-02-22-round_trip",
+   "id": "f-HKG-KIX-2027-02-10-2027-02-14-round_trip",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -631,24 +747,24 @@
    "dest_name": "大阪",
    "origin_airport": "HKG",
    "dest_airport": "KIX",
-   "depart": "2027-02-17",
-   "return": "2027-02-22",
+   "depart": "2027-02-10",
+   "return": "2027-02-14",
    "trip": "round_trip",
-   "price": 2094,
+   "price": 3291,
    "currency": "HKD",
-   "airline": "UO",
-   "airline_name": "香港快運",
-   "flight_number": "UO688",
+   "airline": "MM",
+   "airline_name": "樂桃",
+   "flight_number": "MM064",
    "stops": 0,
-   "return_stops": 0,
+   "return_stops": 1,
    "source": {
     "name": "Aviasales",
-    "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG1702OSA22021?t=UO18028755001802892000000215HKGKIX18033048001803318000000280KIXHKG_9d176d59be810f2050d281e929e387f9_22047&search_date=26112026&expected_price_uuid=01a21605-6d21-8030-acb2-6e3463e77cad&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xgns4xC45fGDvIKsXuwfHw&expected_price_source=share&expected_price_currency=hkd&expected_price=2094"
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/HKG1002OSA14021?t=5J18022635001802279400000205HKGKIX18026337001802679000000815KIXMNLHKG_08f07d564ea8113944afa01e59c0736b_34514&search_date=28112026&expected_price_uuid=01a220cd-3af3-8031-2ed5-cb4e14e59943&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QUKMLPJXRzkNGBDyExNIug&expected_price_source=share&expected_price_currency=hkd&expected_price=3291"
    },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-11-28",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-02"
   },
   {
@@ -663,21 +779,21 @@
    "depart": "2027-03-17",
    "return": "2027-03-25",
    "trip": "round_trip",
-   "price": 2103,
+   "price": 2117,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
-   "flight_number": "UO688",
+   "flight_number": "UO862",
    "stops": 0,
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG1703OSA25031?t=MM18052947001805311200000215HKGKIX18060144001806027300000275KIXHKG_d01725bb5a7899bb598a75075da5ec43_22056&search_date=28112026&expected_price_uuid=01a220b4-9ea7-8030-6f54-441c50a9dc2f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aXe0m-rAMOykIE_5xiyrog&expected_price_source=share&expected_price_currency=hkd&expected_price=2103"
+    "agency": "Kupi.com",
+    "url": "https://www.aviasales.com/search/HKG1703OSA25031?t=MM18052983001805314800000215HKGKIX18060144001806027300000275KIXHKG_a0758e3a71b088f2497ccb3efb709bce_22237&search_date=01122026&expected_price_uuid=01a23030-ef0e-8031-6254-43ab83d57835&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y71zWOwH1Wrj-wxYlwadqw&expected_price_source=share&expected_price_currency=hkd&expected_price=2117"
    },
-   "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-02T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2027-03"
   },
   {
@@ -705,12 +821,12 @@
     "url": "https://www.aviasales.com/search/HKG2704OSA10051?t=MM18087873001808804700000230HKGKIX18099813001809993300000260KIXHKG_8b28d4e4c7c7d4fd2840e5826373c709_25506&search_date=29112026&expected_price_uuid=01a22829-892a-8030-e9ad-adc0fe4e8bfa&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xL-jeQaQDboMsia91_l2WQ&expected_price_source=share&expected_price_currency=hkd&expected_price=2428"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-04"
   },
   {
-   "id": "f-HKG-CTS-2026-12-09-one_way",
+   "id": "f-HKG-CTS-2026-12-08-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -718,53 +834,53 @@
    "dest_name": "札幌",
    "origin_airport": "HKG",
    "dest_airport": "CTS",
-   "depart": "2026-12-09",
+   "depart": "2026-12-08",
    "return": null,
    "trip": "one_way",
-   "price": 1566,
-   "currency": "HKD",
-   "airline": "TW",
-   "airline_name": "德威",
-   "flight_number": "TW640",
-   "stops": 1,
-   "return_stops": null,
-   "source": {
-    "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/HKG0912SPK1?t=TW17967816001796815800000510HKGPUSCTS_3ac554114b35ada2d3d1ef4350752960_16449&search_date=29112026&expected_price_uuid=01a2271a-e306-8030-6f15-b19c8743ae68&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=FT87US86rnQuHw07Bq2Qzg&expected_price_source=share&expected_price_currency=hkd&expected_price=1566"
-   },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
-   "month": "2026-12"
-  },
-  {
-   "id": "f-HKG-CTS-2027-01-02-one_way",
-   "kind": "flight",
-   "origin": "HKG",
-   "origin_name": "香港",
-   "dest": "SPK",
-   "dest_name": "札幌",
-   "origin_airport": "HKG",
-   "dest_airport": "CTS",
-   "depart": "2027-01-02",
-   "return": null,
-   "trip": "one_way",
-   "price": 1996,
+   "price": 1414,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
-   "flight_number": "UO862",
+   "flight_number": "UO628",
    "stops": 1,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
     "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/HKG0201SPK1?t=UO17989047001798967700000990HKGKIXCTS_41e3cea3c65d70cd32838091c7460a2d_20933&search_date=28112026&expected_price_uuid=01a22023-bbc2-8030-af74-4c297e785c25&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3WP6BLNZpsyikDhZigjmKg&expected_price_source=share&expected_price_currency=hkd&expected_price=1996"
+    "url": "https://www.aviasales.com/search/HKG0812SPK1?t=UO17967597001796805600000705HKGHNDNRTCTS_c596235db78be654005f3ee031d71746_14866&search_date=30112026&expected_price_uuid=01a22cef-1aa5-8030-ed7f-ea1929931695&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=z0aABToTgd8VDyg5M0VJpQ&expected_price_source=share&expected_price_currency=hkd&expected_price=1414"
    },
-   "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-02T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2026-12"
+  },
+  {
+   "id": "f-HKG-CTS-2027-01-01-one_way",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "SPK",
+   "dest_name": "札幌",
+   "origin_airport": "HKG",
+   "dest_airport": "CTS",
+   "depart": "2027-01-01",
+   "return": null,
+   "trip": "one_way",
+   "price": 1640,
+   "currency": "HKD",
+   "airline": "HB",
+   "airline_name": "大灣區航空",
+   "flight_number": "HB2580",
+   "stops": 1,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/HKG0101SPK1?t=HB17988366001798881300000685HKGKIXCTS_d4597ed653a0bce5b3be15d6b1c5075f_17247&search_date=30112026&expected_price_uuid=01a22e57-b3ff-8030-2293-cec64df59be9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A-JXP8rdpZKtDX4L-FDLxw&expected_price_source=share&expected_price_currency=hkd&expected_price=1640"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-01"
   },
   {
@@ -792,7 +908,7 @@
     "url": "https://www.aviasales.com/search/HKG2002SPK1?t=UO18031347001803201300001050HKGKIXCTS_db8f9b7b772f38b84e96e5928beb1be1_18305&search_date=29112026&expected_price_uuid=01a22996-6ee0-8030-6be1-0b1ff7eacd79&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yuEFJ1R_rZ3XqrsZwVV82g&expected_price_source=share&expected_price_currency=hkd&expected_price=1741"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-02"
   },
@@ -821,9 +937,67 @@
     "url": "https://www.aviasales.com/search/HKG0403SPK1?t=UO18042045001804274400001105HKGHNDNRTCTS_c4157c3323a3eabf904c1b784425cfcd_15110&search_date=29112026&expected_price_uuid=01a22995-d8ca-8030-6d60-2f0a3dd54047&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0-jFDJGYl2AaE3uIaxs3Lg&expected_price_source=share&expected_price_currency=hkd&expected_price=1437"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-03"
+  },
+  {
+   "id": "f-HKG-CTS-2027-05-23-one_way",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "SPK",
+   "dest_name": "札幌",
+   "origin_airport": "HKG",
+   "dest_airport": "CTS",
+   "depart": "2027-05-23",
+   "return": null,
+   "trip": "one_way",
+   "price": 1972,
+   "currency": "HKD",
+   "airline": "BR",
+   "airline_name": "長榮",
+   "flight_number": "BR858",
+   "stops": 1,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/HKG2305SPK1?t=BR18111063001811159700000830HKGTPECTS_7c31bb2cb08da3f579427d4a6776fae2_20569&search_date=28112026&expected_price_uuid=01a22322-1481-8030-6539-4c932afc1d59&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=MYQWCviuBZ71W4ynm_ZAjA&expected_price_source=share&expected_price_currency=hkd&expected_price=1972"
+   },
+   "observed_on": "2026-11-28",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-02T15:59:59Z",
+   "month": "2027-05"
+  },
+  {
+   "id": "f-HKG-CTS-2026-12-30-2027-01-06-round_trip",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "SPK",
+   "dest_name": "札幌",
+   "origin_airport": "HKG",
+   "dest_airport": "CTS",
+   "depart": "2026-12-30",
+   "return": "2027-01-06",
+   "trip": "round_trip",
+   "price": 3739,
+   "currency": "HKD",
+   "airline": "HB",
+   "airline_name": "大灣區航空",
+   "flight_number": "HB2580",
+   "stops": 1,
+   "return_stops": 1,
+   "source": {
+    "name": "Aviasales",
+    "agency": "eSky",
+    "url": "https://www.aviasales.com/search/HKG3012SPK06011?t=UO17986638001798732200001080HKGKIXCTS17992719001799325600000955CTSHNDNRTHKG_17b8713b3d570c163eb370a5bcfbe47b_39278&search_date=01122026&expected_price_uuid=01a23021-97e7-8040-6029-164a98ceabd2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EnJUjbGV55moG_ntzrhPMw&expected_price_source=share&expected_price_currency=hkd&expected_price=3739"
+   },
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2026-12"
   },
   {
    "id": "f-HKG-CTS-2027-01-18-2027-01-22-round_trip",
@@ -850,37 +1024,37 @@
     "url": "https://www.aviasales.com/search/HKG1801SPK22011?t=UO18003021001800348000000705HKGHNDNRTCTS18006159001800647400000585CTSNRTHKG_8d57553618889ecec108f993706b8642_30722&search_date=27112026&expected_price_uuid=01a21d05-7f64-8040-a14c-81d73c0320b1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1bDIXF9-TovKpZa-ZJAXlA&expected_price_source=share&expected_price_currency=hkd&expected_price=2928"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-HKG-NRT-2026-12-09-one_way",
+   "id": "f-HKG-HND-2026-12-29-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
    "dest": "TYO",
    "dest_name": "東京",
    "origin_airport": "HKG",
-   "dest_airport": "NRT",
-   "depart": "2026-12-09",
+   "dest_airport": "HND",
+   "depart": "2026-12-29",
    "return": null,
    "trip": "one_way",
-   "price": 1026,
+   "price": 1004,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
-   "flight_number": "UO652",
+   "flight_number": "UO628",
    "stops": 0,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/HKG0912TYO1?t=UO17968281001796846400000245HKGNRT_8195d7e8c182472fefcd1ed3e09a9c6a_10784&search_date=29112026&expected_price_uuid=01a228bc-d2e6-8030-e2da-a83b7e9a61f8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gk7WyL89bYXUv1eAdSahTg&expected_price_source=share&expected_price_currency=hkd&expected_price=1026"
+    "agency": "Kiwi.com",
+    "url": "https://www.aviasales.com/search/HKG2912TYO1?t=UO17985741001798591500000230HKGHND_91c559985cf5ed26b70ffb1c842b7589_10643&search_date=01122026&expected_price_uuid=01a23183-99c7-8030-e56f-8101488ec4b6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JDHcf1uPdwB1thZ2aZt-0A&expected_price_source=share&expected_price_currency=hkd&expected_price=1004"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -908,12 +1082,12 @@
     "url": "https://www.aviasales.com/search/HKG2601TYO1?t=UO18009933001801010700000230HKGHND_198180fc6184f5b525f0c4910a290f01_10446&search_date=29112026&expected_price_uuid=01a22718-df5f-8040-24be-2e230dc5d241&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JDHcf1uPdwB1thZ2aZt-0A&expected_price_source=share&expected_price_currency=hkd&expected_price=994"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-HKG-HND-2027-02-24-one_way",
+   "id": "f-HKG-HND-2027-02-22-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -921,10 +1095,10 @@
    "dest_name": "東京",
    "origin_airport": "HKG",
    "dest_airport": "HND",
-   "depart": "2027-02-24",
+   "depart": "2027-02-22",
    "return": null,
    "trip": "one_way",
-   "price": 990,
+   "price": 1010,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
@@ -933,12 +1107,12 @@
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/HKG2402TYO1?t=UO18034989001803516300000230HKGHND_ca0d5b01481c50bfcc692c892f5c5db6_10388&search_date=28112026&expected_price_uuid=01a22090-6584-8030-6783-735f48a61861&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JDHcf1uPdwB1thZ2aZt-0A&expected_price_source=share&expected_price_currency=hkd&expected_price=990"
+    "agency": "Kupi.com",
+    "url": "https://www.aviasales.com/search/HKG2202TYO1?t=UO18033261001803343500000230HKGHND_c7a9f35766da0dd639677f14328fb82b_10710&search_date=01122026&expected_price_uuid=01a23183-7e59-8030-e777-41fcd6865ff6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=JDHcf1uPdwB1thZ2aZt-0A&expected_price_source=share&expected_price_currency=hkd&expected_price=1010"
    },
-   "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-02T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2027-02"
   },
   {
@@ -966,70 +1140,12 @@
     "url": "https://www.aviasales.com/search/HKG0203TYO1?t=UO18040173001804034700000230HKGHND_ca140fb8651941faa8ce6dd89a1151c6_10447&search_date=29112026&expected_price_uuid=01a225c3-e798-8030-66a7-385779cd871e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JDHcf1uPdwB1thZ2aZt-0A&expected_price_source=share&expected_price_currency=hkd&expected_price=1001"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-03"
   },
   {
-   "id": "f-HKG-NRT-2027-04-20-one_way",
-   "kind": "flight",
-   "origin": "HKG",
-   "origin_name": "香港",
-   "dest": "TYO",
-   "dest_name": "東京",
-   "origin_airport": "HKG",
-   "dest_airport": "NRT",
-   "depart": "2027-04-20",
-   "return": null,
-   "trip": "one_way",
-   "price": 1288,
-   "currency": "HKD",
-   "airline": "UO",
-   "airline_name": "香港快運",
-   "flight_number": "UO848",
-   "stops": 0,
-   "return_stops": null,
-   "source": {
-    "name": "Aviasales",
-    "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/HKG2004TYO1?t=UO18082125001808232300000270HKGNRT_acfb8803a4cd8344e0ca0396cd0c51a3_13527&search_date=26112026&expected_price_uuid=01a217cf-5f13-8030-2c69-2b9e2f931337&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=3_ZFDGsPM_xZH9esGRl12g&expected_price_source=share&expected_price_currency=hkd&expected_price=1288"
-   },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
-   "month": "2027-04"
-  },
-  {
-   "id": "f-HKG-NRT-2026-12-08-2026-12-10-round_trip",
-   "kind": "flight",
-   "origin": "HKG",
-   "origin_name": "香港",
-   "dest": "TYO",
-   "dest_name": "東京",
-   "origin_airport": "HKG",
-   "dest_airport": "NRT",
-   "depart": "2026-12-08",
-   "return": "2026-12-10",
-   "trip": "round_trip",
-   "price": 2032,
-   "currency": "HKD",
-   "airline": "UO",
-   "airline_name": "香港快運",
-   "flight_number": "UO650",
-   "stops": 0,
-   "return_stops": 0,
-   "source": {
-    "name": "Aviasales",
-    "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG0812TYO10121?t=UO17967384001796756700000245HKGNRT17969361001796952000000325NRTHKG_54f5e2242c8562a348dbadb74227fb31_21405&search_date=30112026&expected_price_uuid=01a22ab0-e805-8030-2bd4-8bc2f7d6b170&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HU8dxHOoTy4fJtpTH-WQJA&expected_price_source=share&expected_price_currency=hkd&expected_price=2032"
-   },
-   "observed_on": "2026-11-30",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-04T15:59:59Z",
-   "month": "2026-12"
-  },
-  {
-   "id": "f-HKG-HND-2027-01-18-2027-01-28-round_trip",
+   "id": "f-HKG-HND-2027-04-06-one_way",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
@@ -1037,10 +1153,68 @@
    "dest_name": "東京",
    "origin_airport": "HKG",
    "dest_airport": "HND",
-   "depart": "2027-01-18",
-   "return": "2027-01-28",
+   "depart": "2027-04-06",
+   "return": null,
+   "trip": "one_way",
+   "price": 1298,
+   "currency": "HKD",
+   "airline": "UO",
+   "airline_name": "香港快運",
+   "flight_number": "UO628",
+   "stops": 0,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Kupi.com",
+    "url": "https://www.aviasales.com/search/HKG0604TYO1?t=UO18070416001807060800000260HKGHND_0d0f2e57f660d666036c0adb141aa13d_13630&search_date=01122026&expected_price_uuid=01a22fb9-4bd7-8030-a03e-e00f47be7c40&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Iabqb4wS7DdCr7uxWJxctw&expected_price_source=share&expected_price_currency=hkd&expected_price=1298"
+   },
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2027-04"
+  },
+  {
+   "id": "f-HKG-NRT-2027-05-20-one_way",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "TYO",
+   "dest_name": "東京",
+   "origin_airport": "HKG",
+   "dest_airport": "NRT",
+   "depart": "2027-05-20",
+   "return": null,
+   "trip": "one_way",
+   "price": 1252,
+   "currency": "HKD",
+   "airline": "UO",
+   "airline_name": "香港快運",
+   "flight_number": "UO870",
+   "stops": 0,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Kupi.com",
+    "url": "https://www.aviasales.com/search/HKG2005TYO1?t=UO18108093001810829100000270HKGNRT_2091cc0899224eb2e692e47a764e66b2_13154&search_date=01122026&expected_price_uuid=01a23073-63c2-8031-6461-7c447be1874a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=T7SnGSVi1Qc5iMW-R_eqHA&expected_price_source=share&expected_price_currency=hkd&expected_price=1252"
+   },
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2027-05"
+  },
+  {
+   "id": "f-HKG-HND-2026-12-28-2027-01-12-round_trip",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "TYO",
+   "dest_name": "東京",
+   "origin_airport": "HKG",
+   "dest_airport": "HND",
+   "depart": "2026-12-28",
+   "return": "2027-01-12",
    "trip": "round_trip",
-   "price": 2099,
+   "price": 1959,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
@@ -1049,12 +1223,41 @@
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG1801TYO28011?t=UO18003021001800319500000230HKGHND18011697001801185600000325NRTHKG_259a95ac9029aeeb20d910b45b4e6365_22021&search_date=28112026&expected_price_uuid=01a2210d-1c58-8030-e31f-cfb8ff9ff66d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B6cI-OTAdxUjoNIGsd67GQ&expected_price_source=share&expected_price_currency=hkd&expected_price=2099"
+    "agency": "Ubfly",
+    "url": "https://www.aviasales.com/search/HKG2812TYO12011?t=UO17984877001798505100000230HKGHND17997417001799757600000325NRTHKG_4b0d95a25d33dbd792c9167cfccd07b0_20600&search_date=30112026&expected_price_uuid=01a22e9c-5fab-8030-e556-8ce0b902efc4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2P1AnTPMPx1HJXgo0X0pOw&expected_price_source=share&expected_price_currency=hkd&expected_price=1959"
    },
-   "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-02T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2026-12"
+  },
+  {
+   "id": "f-HKG-NRT-2027-01-18-2027-01-25-round_trip",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "TYO",
+   "dest_name": "東京",
+   "origin_airport": "HKG",
+   "dest_airport": "NRT",
+   "depart": "2027-01-18",
+   "return": "2027-01-25",
+   "trip": "round_trip",
+   "price": 2208,
+   "currency": "HKD",
+   "airline": "HB",
+   "airline_name": "大灣區航空",
+   "flight_number": "HB320",
+   "stops": 0,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/HKG1801TYO25011?t=HB18002631001800281400000245HKGNRT18008898001800906600000340NRTHKG_288ae2c5995f4a4b0049757e79ce0779_23289&search_date=30112026&expected_price_uuid=01a22bf7-2dcf-8031-2806-6c836478c334&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH1%7CR1%7CTBC1&itinerary_key=xU1zVpKlQLpTd9GjuUq3Yg&expected_price_source=share&expected_price_currency=hkd&expected_price=2208"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-01"
   },
   {
@@ -1069,7 +1272,7 @@
    "depart": "2027-02-22",
    "return": "2027-02-26",
    "trip": "round_trip",
-   "price": 2034,
+   "price": 2033,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
@@ -1079,10 +1282,10 @@
    "source": {
     "name": "Aviasales",
     "agency": "Trip.com",
-    "url": "https://www.aviasales.com/search/HKG2202TYO26021?t=UO18033048001803323100000245HKGNRT18036237001803639000000315HNDHKG_8dd5a62a90a827f953f0bb7f02bc0b1e_21418&search_date=30112026&expected_price_uuid=01a22ada-a6b9-8030-605c-def6f0ae604f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xYAjcFEhKS0q_0uC9kyUrg&expected_price_source=share&expected_price_currency=hkd&expected_price=2034"
+    "url": "https://www.aviasales.com/search/HKG2202TYO26021?t=UO18033048001803323100000245HKGNRT18036237001803639000000315HNDHKG_8dd5a62a90a827f953f0bb7f02bc0b1e_21418&search_date=30112026&expected_price_uuid=01a22ada-a6b9-8030-605c-def6f0ae604f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xYAjcFEhKS0q_0uC9kyUrg&expected_price_source=share&expected_price_currency=hkd&expected_price=2033"
    },
    "observed_on": "2026-11-30",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-02"
   },
@@ -1111,38 +1314,67 @@
     "url": "https://www.aviasales.com/search/HKG0103TYO06031?t=UO18039309001803948300000230HKGHND18043521001804368000000325NRTHKG_4a910838ac9dfe6a1f499e185d47cb0f_22535&search_date=28112026&expected_price_uuid=01a221ff-f067-8031-67ab-43522afbeaa7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TgIWwmuURqs5qHH__UA93Q&expected_price_source=share&expected_price_currency=hkd&expected_price=2148"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-03"
   },
   {
-   "id": "f-HKG-HND-2027-04-26-2027-04-29-round_trip",
+   "id": "f-HKG-NRT-2027-04-19-2027-04-25-round_trip",
    "kind": "flight",
    "origin": "HKG",
    "origin_name": "香港",
    "dest": "TYO",
    "dest_name": "東京",
    "origin_airport": "HKG",
-   "dest_airport": "HND",
-   "depart": "2027-04-26",
-   "return": "2027-04-29",
+   "dest_airport": "NRT",
+   "depart": "2027-04-19",
+   "return": "2027-04-25",
    "trip": "round_trip",
-   "price": 2635,
+   "price": 2615,
    "currency": "HKD",
    "airline": "UO",
    "airline_name": "香港快運",
-   "flight_number": "UO628",
+   "flight_number": "UO646",
+   "stops": 0,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/HKG1904TYO25041?t=UO18081396001808159400000270HKGNRT18086400001808655900000325NRTHKG_2cb3c7ab82d0b1f0aa708669bd5a7e8f_27719&search_date=01122026&expected_price_uuid=01a23164-ab81-8031-6f75-84e530acf563&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1EhbWLHQmte9urlieFCXpA&expected_price_source=share&expected_price_currency=hkd&expected_price=2615"
+   },
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2027-04"
+  },
+  {
+   "id": "f-HKG-NRT-2027-05-02-2027-05-05-round_trip",
+   "kind": "flight",
+   "origin": "HKG",
+   "origin_name": "香港",
+   "dest": "TYO",
+   "dest_name": "東京",
+   "origin_airport": "HKG",
+   "dest_airport": "NRT",
+   "depart": "2027-05-02",
+   "return": "2027-05-05",
+   "trip": "round_trip",
+   "price": 2732,
+   "currency": "HKD",
+   "airline": "UO",
+   "airline_name": "香港快運",
+   "flight_number": "UO650",
    "stops": 0,
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
     "agency": "Vayama",
-    "url": "https://www.aviasales.com/search/HKG2604TYO29041?t=UO18087696001808788800000260HKGHND18090267001809040800000295NRTHKG_ee492bb1b9f7dee92f7b3a495e9cc8ea_27663&search_date=27112026&expected_price_uuid=01a21bf3-b6d9-8040-2581-845bfcd17735&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TW2NMw9E2NJKCCtPBVYXkg&expected_price_source=share&expected_price_currency=hkd&expected_price=2635"
+    "url": "https://www.aviasales.com/search/HKG0205TYO05051?t=UO18092673001809287100000270HKGNRT18095496001809563700000295NRTHKG_b95fe91c7791be6be1838ce6c9790821_28680&search_date=27112026&expected_price_uuid=01a21bf4-7403-8040-a160-644b8a9b4792&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7ltzOwlqbMYiisxAjKtLyw&expected_price_source=share&expected_price_currency=hkd&expected_price=2732"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
-   "month": "2027-04"
+   "month": "2027-05"
   },
   {
    "id": "f-TPE-FUK-2026-12-09-one_way",
@@ -1169,7 +1401,7 @@
     "url": "https://www.aviasales.com/search/TPE0912FUK1?t=IT17967987001796810400000135TPEFUK_26352956907344bdc738a6e2bf64468a_9783&search_date=27112026&expected_price_uuid=01a21b3f-bf75-8040-abcb-819df423097d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5bqMCyb2aHKC3EGmjqZzPg&expected_price_source=share&expected_price_currency=twd&expected_price=3926"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2026-12"
   },
@@ -1198,7 +1430,7 @@
     "url": "https://www.aviasales.com/search/TPE0301FUK1?t=IT17989587001798970400000135TPEFUK_22dd8b524fc706d1e99872ed11023d82_10731&search_date=28112026&expected_price_uuid=01a22438-3a65-8030-67f9-d295f72cf34a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5bqMCyb2aHKC3EGmjqZzPg&expected_price_source=share&expected_price_currency=twd&expected_price=4335"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-01"
   },
@@ -1227,7 +1459,7 @@
     "url": "https://www.aviasales.com/search/TPE2803FUK1?t=AK18062352001806247200000140TPEFUK_6aeab857766eff58fada0d8300af5aa4_15604&search_date=29112026&expected_price_uuid=01a22510-d4f3-8040-2503-2646336dbf12&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UyOpWatI4Qc7yLRfqDQnxA&expected_price_source=share&expected_price_currency=twd&expected_price=6304"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-03"
   },
@@ -1243,7 +1475,7 @@
    "depart": "2027-04-02",
    "return": null,
    "trip": "one_way",
-   "price": 8954,
+   "price": 9214,
    "currency": "TWD",
    "airline": "5J",
    "airline_name": "宿霧太平洋",
@@ -1253,11 +1485,11 @@
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE0204FUK1?t=5J18066357001806692400000885TPEMNLFUK_1f5cf5407fa459dba302e3551b05d083_22351&search_date=29112026&expected_price_uuid=01a229ab-870c-8040-6106-bea9adb9784c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=lgKFYssMvdIE7C6Jrb5cbw&expected_price_source=share&expected_price_currency=twd&expected_price=8954"
+    "url": "https://www.aviasales.com/search/TPE0204FUK1?t=5J18066357001806692400000885TPEMNLFUK_1f5cf5407fa459dba302e3551b05d083_23100&search_date=30112026&expected_price_uuid=01a22e10-6f28-8040-6aa5-e31ec150a403&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=lgKFYssMvdIE7C6Jrb5cbw&expected_price_source=share&expected_price_currency=twd&expected_price=9214"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-04"
   },
   {
@@ -1272,7 +1504,7 @@
    "depart": "2026-12-28",
    "return": "2027-01-07",
    "trip": "round_trip",
-   "price": 6634,
+   "price": 6504,
    "currency": "TWD",
    "airline": "AK",
    "airline_name": "AK",
@@ -1282,15 +1514,15 @@
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE2812FUK07011?t=AK17984592001798471200000140TPEFUK17993400001799346600000170FUKTPE_cecfa9f1c007c58863d62e0bf614ed13_16532&search_date=29112026&expected_price_uuid=01a22776-646b-8040-a321-f75dce0c9c1a&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BV_eWiku58N7FLOeXvVGqA&expected_price_source=share&expected_price_currency=twd&expected_price=6634"
+    "url": "https://www.aviasales.com/search/TPE2812FUK07011?t=AK17984592001798471200000140TPEFUK17993400001799346600000170FUKTPE_cecfa9f1c007c58863d62e0bf614ed13_16305&search_date=30112026&expected_price_uuid=01a22ddd-47f3-8040-61fa-5f5601e8cfb0&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BV_eWiku58N7FLOeXvVGqA&expected_price_source=share&expected_price_currency=twd&expected_price=6504"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
   {
-   "id": "f-TPE-FUK-2027-01-03-2027-01-07-round_trip",
+   "id": "f-TPE-FUK-2027-01-02-2027-01-06-round_trip",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1298,10 +1530,10 @@
    "dest_name": "福岡",
    "origin_airport": "TPE",
    "dest_airport": "FUK",
-   "depart": "2027-01-03",
-   "return": "2027-01-07",
+   "depart": "2027-01-02",
+   "return": "2027-01-06",
    "trip": "round_trip",
-   "price": 8053,
+   "price": 8079,
    "currency": "TWD",
    "airline": "IT",
    "airline_name": "台灣虎航",
@@ -1310,12 +1542,12 @@
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Kiwi.com",
-    "url": "https://www.aviasales.com/search/TPE0301FUK07011?t=AK17989587001798970400000135TPEFUK17993400001799346600000170FUKTPE_bb84d26b0a9860a8e014b08d01a639cd_20068&search_date=29112026&expected_price_uuid=01a228a1-b4bd-8040-6628-b3c65bbc2b66&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HBut1Jml6TBnClf9Yy3nHw&expected_price_source=share&expected_price_currency=twd&expected_price=8053"
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/TPE0201FUK06011?t=IT17988723001798884000000135TPEFUK17992329001799239200000165FUKTPE_c1401fb080861852bd955b6ea6b3b2bc_19999&search_date=28112026&expected_price_uuid=01a222dc-3ec5-8040-aec9-bc87c9c8e661&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kkhv2dWBLocvBkwAe66C2Q&expected_price_source=share&expected_price_currency=twd&expected_price=8079"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-28",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-01"
   },
   {
@@ -1343,7 +1575,7 @@
     "url": "https://www.aviasales.com/search/TPE1802FUK22021?t=IT18029544001802966100000135TPEFUK18032937001803300000000165FUKTPE_f4d1b9ff514fbb79168a9cdcd1559ab9_23582&search_date=28112026&expected_price_uuid=01a22250-3777-8040-2cda-6ebbcee6a15a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FOofhO6uAAARvVjSR4GL3g&expected_price_source=share&expected_price_currency=twd&expected_price=9527"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-02"
   },
@@ -1372,7 +1604,7 @@
     "url": "https://www.aviasales.com/search/TPE2803FUK02041?t=AK18062352001806247200000140TPEFUK18066828001806688200000150FUKTPE_ca335342931c97c5530c9c2fc5149fcd_29409&search_date=29112026&expected_price_uuid=01a22510-e830-8040-295e-08b61a6c1ba5&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pGuWo308Ps9gfzq0-NcSpg&expected_price_source=share&expected_price_currency=twd&expected_price=11881"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-03"
   },
@@ -1401,12 +1633,12 @@
     "url": "https://www.aviasales.com/search/TPE2004FUK24041?t=AK18082224001808234400000140TPEFUK18085836001808589000000150FUKTPE_2bfff2c23f77bc5d69dc9d612c2a1155_22371&search_date=29112026&expected_price_uuid=01a22856-f21d-8040-ad04-97265ceeb1d9&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8agwzgWRmajA99XSrUDIYA&expected_price_source=share&expected_price_currency=twd&expected_price=8977"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-04"
   },
   {
-   "id": "f-TPE-NGO-2026-12-17-one_way",
+   "id": "f-TPE-NGO-2026-12-27-one_way",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1414,24 +1646,24 @@
    "dest_name": "名古屋",
    "origin_airport": "TPE",
    "dest_airport": "NGO",
-   "depart": "2026-12-17",
+   "depart": "2026-12-27",
    "return": null,
    "trip": "one_way",
-   "price": 5089,
+   "price": 3786,
    "currency": "TWD",
-   "airline": "VZ",
-   "airline_name": "VietJet",
-   "flight_number": "VZ568",
-   "stops": 1,
+   "airline": "MM",
+   "airline_name": "樂桃",
+   "flight_number": "MM724",
+   "stops": 0,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Kiwi.com",
-    "url": "https://www.aviasales.com/search/TPE1712NGO1?t=MM17975187001797547200000415TPEOKANGO_c24f4af1ebda934c66ad052fef9021e2_12672&search_date=27112026&expected_price_uuid=01a21dfd-3089-8031-2ff7-dc3ad645bbae&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ppPQ5fYeukxJ_P1PvzDuoQ&expected_price_source=share&expected_price_currency=twd&expected_price=5089"
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/TPE2712NGO1?t=MM17983401001798352700000150TPENGO_e0a5927cf843307b77af62c49022f760_9492&search_date=30112026&expected_price_uuid=01a22e18-349b-8030-67d1-b2e672f34aff&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kF23UhDDBd8B-3_1XkjZLA&expected_price_source=share&expected_price_currency=twd&expected_price=3786"
    },
-   "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-01T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -1459,7 +1691,7 @@
     "url": "https://www.aviasales.com/search/TPE1604NGO1?t=MM18078414001807855200000170TPENGO_390b24f63354b61c04fdec0d25fe58ca_12239&search_date=28112026&expected_price_uuid=01a22146-07a9-8040-6422-fb89338e1f01&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=llVJt4SGaYFzSiHa1-v03A&expected_price_source=share&expected_price_currency=twd&expected_price=4918"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-04"
   },
@@ -1488,7 +1720,7 @@
     "url": "https://www.aviasales.com/search/TPE2712NGO31121?t=MM17983401001798352700000150TPENGO17987574001798767000000220NGOTPE_376242052560ba603bb3e5d44b4dbbde_20665&search_date=28112026&expected_price_uuid=01a222b7-2817-8040-ac27-80867f210560&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0xt-UazPO-XkhEKnMzoC_g&expected_price_source=share&expected_price_currency=twd&expected_price=8348"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2026-12"
   },
@@ -1517,9 +1749,67 @@
     "url": "https://www.aviasales.com/search/TPE0501NGO09011?t=MM17991177001799130300000150TPENGO17995350001799544600000220NGOTPE_31b981c33c0838d94b15231a004aa2b8_24734&search_date=27112026&expected_price_uuid=01a21da0-6476-8040-6278-2c27a3d29500&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0xt-UazPO-XkhEKnMzoC_g&expected_price_source=share&expected_price_currency=twd&expected_price=9927"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-01"
+  },
+  {
+   "id": "f-TPE-NGO-2027-02-24-2027-03-01-round_trip",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "NGO",
+   "dest_name": "名古屋",
+   "origin_airport": "TPE",
+   "dest_airport": "NGO",
+   "depart": "2027-02-24",
+   "return": "2027-03-01",
+   "trip": "round_trip",
+   "price": 11983,
+   "currency": "TWD",
+   "airline": "MM",
+   "airline_name": "樂桃",
+   "flight_number": "MM724",
+   "stops": 0,
+   "return_stops": 1,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/TPE2402NGO01031?t=MM18034377001803450300000150TPENGO18039288001803978900000895NGOOKATPE_548b05b772b602599cfcac6edaccfdd4_29966&search_date=01122026&expected_price_uuid=01a230a1-d2f2-8040-29ac-517dc828deb1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6GWago9_M74E2TwnwenLaw&expected_price_source=share&expected_price_currency=twd&expected_price=11983"
+   },
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
+   "month": "2027-02"
+  },
+  {
+   "id": "f-TPE-NGO-2027-04-05-2027-04-10-round_trip",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "NGO",
+   "dest_name": "名古屋",
+   "origin_airport": "TPE",
+   "dest_airport": "NGO",
+   "depart": "2027-04-05",
+   "return": "2027-04-10",
+   "trip": "round_trip",
+   "price": 12021,
+   "currency": "TWD",
+   "airline": "Z2",
+   "airline_name": "Z2",
+   "flight_number": "Z2125",
+   "stops": 1,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Vayama",
+    "url": "https://www.aviasales.com/search/TPE0504NGO10041?t=5J18069216001807014900001495TPEMNLNGO18073971001807404900000190NGOTPE_8d3f757228630b112bf8f0926782bb7e_30156&search_date=30112026&expected_price_uuid=01a22d18-f690-8040-a926-4adc9c107c7a&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cuvCiCkso94ulwEF1c7r6w&expected_price_source=share&expected_price_currency=twd&expected_price=12021"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2027-04"
   },
   {
    "id": "f-TPE-OKA-2026-12-30-one_way",
@@ -1546,9 +1836,38 @@
     "url": "https://www.aviasales.com/search/TPE3012OKA1?t=IT17986548001798663200000080TPEOKA_b2acba41541fe6a82f5a8555f8e90ced_7374&search_date=29112026&expected_price_uuid=01a229bc-ea7f-8040-6d19-41d226f98b79&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JBknKPSMV3Zp0Xhh6k_WXA&expected_price_source=share&expected_price_currency=twd&expected_price=2954"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2026-12"
+  },
+  {
+   "id": "f-TPE-OKA-2027-02-24-one_way",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "OKA",
+   "dest_name": "沖繩",
+   "origin_airport": "TPE",
+   "dest_airport": "OKA",
+   "depart": "2027-02-24",
+   "return": null,
+   "trip": "one_way",
+   "price": 2955,
+   "currency": "TWD",
+   "airline": "MM",
+   "airline_name": "樂桃",
+   "flight_number": "MM930",
+   "stops": 0,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/TPE2402OKA1?t=MM18034932001803502200000090TPEOKA_c24d012d9be7a0bf5caf9c0da6fe8421_7410&search_date=30112026&expected_price_uuid=01a22c60-59a8-8030-a86e-323fd3618dfb&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sS5TwKCC7fHZFlyHljSwAQ&expected_price_source=share&expected_price_currency=twd&expected_price=2955"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2027-02"
   },
   {
    "id": "f-TPE-OKA-2027-03-30-one_way",
@@ -1575,7 +1894,7 @@
     "url": "https://www.aviasales.com/search/TPE3003OKA1?t=IT18064314001806439800000080TPEOKA_090e104a55f4e7b67a8777f20d2a6c9d_8235&search_date=27112026&expected_price_uuid=01a21ba0-643d-8030-2fe9-8b676b13ff80&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VK0LkY3S_T-JmgkuFs6RxA&expected_price_source=share&expected_price_currency=twd&expected_price=3305"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-03"
   },
@@ -1591,21 +1910,21 @@
    "depart": "2026-12-28",
    "return": "2027-01-09",
    "trip": "round_trip",
-   "price": 4949,
+   "price": 4796,
    "currency": "TWD",
    "airline": "IT",
    "airline_name": "台灣虎航",
-   "flight_number": "IT230",
+   "flight_number": "IT232",
    "stops": 0,
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE2812OKA09011?t=IT17984397001798448100000080TPEOKA17994879001799490000000095OKATPE_4dc7ff7c6402513ef62d56876037ad61_12351&search_date=29112026&expected_price_uuid=01a22913-74d1-8040-a14a-1552c9f361f8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Eu2glMen5dlAUcfY4JiO2Q&expected_price_source=share&expected_price_currency=twd&expected_price=4949"
+    "url": "https://www.aviasales.com/search/TPE2812OKA09011?t=IT17984820001798490400000080TPEOKA17994879001799490000000095OKATPE_606cf474606b441e9cf4b4d803a41647_12023&search_date=30112026&expected_price_uuid=01a22dec-155c-8040-2bf7-e18f1f9ed499&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wMIT5VmpeVKzwiqp-si5VQ&expected_price_source=share&expected_price_currency=twd&expected_price=4796"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -1620,7 +1939,7 @@
    "depart": "2027-01-05",
    "return": "2027-01-15",
    "trip": "round_trip",
-   "price": 4848,
+   "price": 4657,
    "currency": "TWD",
    "airline": "IT",
    "airline_name": "台灣虎航",
@@ -1630,15 +1949,15 @@
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE0501OKA15011?t=IT17991732001799181600000080TPEOKA18000063001800008400000095OKATPE_9a76784efdcb57f32c4d5dee1fdc8ef6_12099&search_date=29112026&expected_price_uuid=01a22912-e500-8040-2fa3-c52be4d3fee3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ThIY0n-owo0qDgQyJwmH9g&expected_price_source=share&expected_price_currency=twd&expected_price=4848"
+    "url": "https://www.aviasales.com/search/TPE0501OKA15011?t=IT17991732001799181600000080TPEOKA18000063001800008400000095OKATPE_9a76784efdcb57f32c4d5dee1fdc8ef6_11676&search_date=30112026&expected_price_uuid=01a22e32-5974-8040-2406-e910e48b7b06&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ThIY0n-owo0qDgQyJwmH9g&expected_price_source=share&expected_price_currency=twd&expected_price=4657"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-TPE-OKA-2027-02-23-2027-02-27-round_trip",
+   "id": "f-TPE-OKA-2027-02-16-2027-02-20-round_trip",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1646,28 +1965,28 @@
    "dest_name": "沖繩",
    "origin_airport": "TPE",
    "dest_airport": "OKA",
-   "depart": "2027-02-23",
-   "return": "2027-02-27",
+   "depart": "2027-02-16",
+   "return": "2027-02-20",
    "trip": "round_trip",
-   "price": 5050,
+   "price": 4724,
    "currency": "TWD",
-   "airline": "IT",
-   "airline_name": "台灣虎航",
-   "flight_number": "IT232",
+   "airline": "VZ",
+   "airline_name": "VietJet",
+   "flight_number": "VZ568",
    "stops": 0,
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE2302OKA27021?t=IT18034068001803415200000080TPEOKA18037215001803723600000095OKATPE_a2c3b7f8272243b6f92c356efedffce9_12584&search_date=29112026&expected_price_uuid=01a22816-8f0b-8040-a72c-f2cb86ea627e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0sfJ7NIWukdOE7fvdO5zmg&expected_price_source=share&expected_price_currency=twd&expected_price=5050"
+    "url": "https://www.aviasales.com/search/TPE1602OKA20021?t=IT18027891001802797800000085TPEOKA18031167001803118800000095OKATPE_34118a4630c79af3ce9f443c9821421c_11850&search_date=30112026&expected_price_uuid=01a22d77-ab55-8040-2c43-c0a9a8bae0f0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vsoTD1Mf53O0pGhtxbt9mw&expected_price_source=share&expected_price_currency=twd&expected_price=4724"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-02"
   },
   {
-   "id": "f-TPE-OKA-2027-03-18-2027-03-21-round_trip",
+   "id": "f-TPE-OKA-2027-03-07-2027-03-14-round_trip",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1675,10 +1994,10 @@
    "dest_name": "沖繩",
    "origin_airport": "TPE",
    "dest_airport": "OKA",
-   "depart": "2027-03-18",
-   "return": "2027-03-21",
+   "depart": "2027-03-07",
+   "return": "2027-03-14",
    "trip": "round_trip",
-   "price": 6522,
+   "price": 5584,
    "currency": "TWD",
    "airline": "MM",
    "airline_name": "樂桃",
@@ -1688,15 +2007,44 @@
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE1803OKA21031?t=MM18053832001805392200000090TPEOKA18056169001805619300000100OKATPE_6b23d058710d8dbdbcf3c2f16eb815e1_16271&search_date=26112026&expected_price_uuid=01a21810-85e4-8040-6d50-997af82c56a2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PiPbN-hqEbHSiKEcUva_7g&expected_price_source=share&expected_price_currency=twd&expected_price=6522"
+    "url": "https://www.aviasales.com/search/TPE0703OKA14031?t=MM18044328001804441800000090TPEOKA18050121001805014500000100OKATPE_309213e6b9e34d721b9881e967074698_14000&search_date=30112026&expected_price_uuid=01a22cc1-d9a4-8030-2e11-a6d6cf0dc243&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rJuM2zxdlekQdq36VasroA&expected_price_source=share&expected_price_currency=twd&expected_price=5584"
    },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-03"
   },
   {
-   "id": "f-TPE-KIX-2026-12-22-one_way",
+   "id": "f-TPE-OKA-2027-05-04-2027-05-08-round_trip",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "OKA",
+   "dest_name": "沖繩",
+   "origin_airport": "TPE",
+   "dest_airport": "OKA",
+   "depart": "2027-05-04",
+   "return": "2027-05-08",
+   "trip": "round_trip",
+   "price": 6132,
+   "currency": "TWD",
+   "airline": "VZ",
+   "airline_name": "VietJet",
+   "flight_number": "VZ568",
+   "stops": 0,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Mytrip.com",
+    "url": "https://www.aviasales.com/search/TPE0405OKA08051?t=MM18094425001809451200000085TPEOKA18097638001809765900000095OKATPE_9198e0e2acf460e441138bdf5c779948_15179&search_date=28112026&expected_price_uuid=01a2228c-7f5d-8040-24cf-4fc368d6bb2f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Bs3Aid-4Im5YCjVmfRyxdw&expected_price_source=share&expected_price_currency=twd&expected_price=6132"
+   },
+   "observed_on": "2026-11-28",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-02T15:59:59Z",
+   "month": "2027-05"
+  },
+  {
+   "id": "f-TPE-KIX-2026-12-08-one_way",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1704,28 +2052,28 @@
    "dest_name": "大阪",
    "origin_airport": "TPE",
    "dest_airport": "KIX",
-   "depart": "2026-12-22",
+   "depart": "2026-12-08",
    "return": null,
    "trip": "one_way",
-   "price": 3546,
+   "price": 3658,
    "currency": "TWD",
-   "airline": "SL",
-   "airline_name": "泰國獅航",
-   "flight_number": "SL396",
+   "airline": "VZ",
+   "airline_name": "VietJet",
+   "flight_number": "VZ566",
    "stops": 0,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
     "agency": "Kiwi.com",
-    "url": "https://www.aviasales.com/search/TPE2212OSA1?t=SL17979300001797942000000140TPEKIX_376ea34f08b1bf88034a29e919b575c7_8829&search_date=27112026&expected_price_uuid=01a21d31-791c-8031-2655-2982bcd4147d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DSad0bwuQVWzK_q95QAUPg&expected_price_source=share&expected_price_currency=twd&expected_price=3546"
+    "url": "https://www.aviasales.com/search/TPE0812OSA1?t=VZ17967153001796727600000145TPEKIX_20a21a61b62a5d5af79be733fbd390ff_9114&search_date=27112026&expected_price_uuid=01a21bf7-a6e2-8030-ee70-2a2e9a6f0b98&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yeBN7xgy0ngp4d9bj0OwwQ&expected_price_source=share&expected_price_currency=twd&expected_price=3658"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2026-12"
   },
   {
-   "id": "f-TPE-KIX-2027-01-11-one_way",
+   "id": "f-TPE-KIX-2027-01-15-one_way",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1733,24 +2081,24 @@
    "dest_name": "大阪",
    "origin_airport": "TPE",
    "dest_airport": "KIX",
-   "depart": "2027-01-11",
+   "depart": "2027-01-15",
    "return": null,
    "trip": "one_way",
-   "price": 4825,
+   "price": 4818,
    "currency": "TWD",
-   "airline": "VZ",
-   "airline_name": "VietJet",
-   "flight_number": "VZ568",
+   "airline": "H1",
+   "airline_name": "H1",
+   "flight_number": "H11218",
    "stops": 1,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/TPE1101OSA1?t=GK17996787001799762700001340TPEOKAKIX_c51366e25b9ea649d09d2558f6a09d4d_12024&search_date=29112026&expected_price_uuid=01a22824-04ff-8030-ecce-283edda972f2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qWwrkrOawmnZDWtxUkWlvw&expected_price_source=share&expected_price_currency=twd&expected_price=4825"
+    "agency": "Kiwi.com",
+    "url": "https://www.aviasales.com/search/TPE1501OSA1?t=GK18000243001800045300000290TPEOKAKIX_29727d23c861bd04baa6c20ec391de25_12078&search_date=30112026&expected_price_uuid=01a22e39-b3d0-8040-a1fd-b9cff29bc8f7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ori_VnHsoCpwzd63Q7xOCA&expected_price_source=share&expected_price_currency=twd&expected_price=4818"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-01"
   },
   {
@@ -1778,9 +2126,38 @@
     "url": "https://www.aviasales.com/search/TPE2602OSA1?t=AK18036564001803670200000170TPEKIX_f18e55120738e4c0318318d6dcb50b93_15925&search_date=27112026&expected_price_uuid=01a21a64-fba1-8040-6c64-e753a62bcc46&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=frH0DXdXOxMpEvjTMokN8Q&expected_price_source=share&expected_price_currency=twd&expected_price=6400"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-02"
+  },
+  {
+   "id": "f-TPE-KIX-2027-03-26-one_way",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "OSA",
+   "dest_name": "大阪",
+   "origin_airport": "TPE",
+   "dest_airport": "KIX",
+   "depart": "2027-03-26",
+   "return": null,
+   "trip": "one_way",
+   "price": 5420,
+   "currency": "TWD",
+   "airline": "GK",
+   "airline_name": "捷星日本",
+   "flight_number": "GK054",
+   "stops": 0,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/TPE2603OSA1?t=GK18060849001806097500000150TPEKIX_c27d9c91a8bef99be9f9ee3a41a55762_13594&search_date=30112026&expected_price_uuid=01a22c4d-0a11-8040-a002-3c399a16179d&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qDCkFw_tzF-xj3UiKhaleQ&expected_price_source=share&expected_price_currency=twd&expected_price=5420"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2027-03"
   },
   {
    "id": "f-TPE-KIX-2027-04-04-one_way",
@@ -1807,9 +2184,38 @@
     "url": "https://www.aviasales.com/search/TPE0404OSA1?t=SL18068289001806841800000155TPEKIX_5f7d7d32745b5f2fc6fb38c046841e5c_8424&search_date=29112026&expected_price_uuid=01a22918-0a16-8040-23c8-615cc635d49b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ja7fsozgjU7f-AbZ90Sgfg&expected_price_source=share&expected_price_currency=twd&expected_price=3375"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-04"
+  },
+  {
+   "id": "f-TPE-KIX-2027-05-18-one_way",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "OSA",
+   "dest_name": "大阪",
+   "origin_airport": "TPE",
+   "dest_airport": "KIX",
+   "depart": "2027-05-18",
+   "return": null,
+   "trip": "one_way",
+   "price": 4380,
+   "currency": "TWD",
+   "airline": "IT",
+   "airline_name": "台灣虎航",
+   "flight_number": "IT212",
+   "stops": 0,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/TPE1805OSA1?t=IT18106533001810666800000165TPEKIX_09255f7cfcdf8be47d3329f29205df92_10965&search_date=30112026&expected_price_uuid=01a22bc2-032d-8030-ad70-609e9b7322bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eNBDNcz20HUMb5S3QfE8Mg&expected_price_source=share&expected_price_currency=twd&expected_price=4380"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2027-05"
   },
   {
    "id": "f-TPE-KIX-2026-12-23-2027-01-20-round_trip",
@@ -1836,12 +2242,12 @@
     "url": "https://www.aviasales.com/search/TPE2312OSA20011?t=MM17980332001798045800000150TPEKIX18004293001800438300000210KIXTPE_8c6d51f0fa5ff4e278bc0d07288e2c81_16760&search_date=27112026&expected_price_uuid=01a21efe-5f93-8031-26a9-66505f18a7bb&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=x0WBBwNtQDc_DOmm55smfQ&expected_price_source=share&expected_price_currency=twd&expected_price=6730"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2026-12"
   },
   {
-   "id": "f-TPE-KIX-2027-01-08-2027-01-11-round_trip",
+   "id": "f-TPE-KIX-2027-01-05-2027-01-10-round_trip",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1849,10 +2255,39 @@
    "dest_name": "大阪",
    "origin_airport": "TPE",
    "dest_airport": "KIX",
-   "depart": "2027-01-08",
-   "return": "2027-01-11",
+   "depart": "2027-01-05",
+   "return": "2027-01-10",
    "trip": "round_trip",
-   "price": 8218,
+   "price": 8048,
+   "currency": "TWD",
+   "airline": "MM",
+   "airline_name": "樂桃",
+   "flight_number": "MM026",
+   "stops": 0,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Farera",
+    "url": "https://www.aviasales.com/search/TPE0501OSA10011?t=MM17991564001799169000000150TPEKIX17995758001799584800000210KIXTPE_ce803754f8c971da27281d33fa027cd1_20182&search_date=30112026&expected_price_uuid=01a22c94-1dd0-8031-2676-66f27d881ee0&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5wLfNaWG3yLkkpmnVwKSrg&expected_price_source=share&expected_price_currency=twd&expected_price=8048"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2027-01"
+  },
+  {
+   "id": "f-TPE-KIX-2027-02-22-2027-02-26-round_trip",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "OSA",
+   "dest_name": "大阪",
+   "origin_airport": "TPE",
+   "dest_airport": "KIX",
+   "depart": "2027-02-22",
+   "return": "2027-02-26",
+   "trip": "round_trip",
+   "price": 7070,
    "currency": "TWD",
    "airline": "MM",
    "airline_name": "樂桃",
@@ -1862,44 +2297,15 @@
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE0801OSA11011?t=MM17994012001799413800000150TPEKIX17996517001799660700000210KIXTPE_829d38dddfba9930c25d8311708c202b_20342&search_date=28112026&expected_price_uuid=01a222db-9481-8040-2fac-6a7a83088892&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FBfDWVJ9irtXz_X3EJ6JKA&expected_price_source=share&expected_price_currency=twd&expected_price=8218"
+    "url": "https://www.aviasales.com/search/TPE2202OSA26021?t=IT18032892001803301800000150TPEKIX18036414001803649800000200KIXTPE_af79af721c8f117d03d70caa7674034a_17754&search_date=30112026&expected_price_uuid=01a22b36-89ab-8040-2ab7-1dfbfff7a158&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wiMGmSwkNHVljgIvN9ru4Q&expected_price_source=share&expected_price_currency=twd&expected_price=7070"
    },
-   "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-02T15:59:59Z",
-   "month": "2027-01"
-  },
-  {
-   "id": "f-TPE-KIX-2027-02-23-2027-03-03-round_trip",
-   "kind": "flight",
-   "origin": "TPE",
-   "origin_name": "台北",
-   "dest": "OSA",
-   "dest_name": "大阪",
-   "origin_airport": "TPE",
-   "dest_airport": "KIX",
-   "depart": "2027-02-23",
-   "return": "2027-03-03",
-   "trip": "round_trip",
-   "price": 8850,
-   "currency": "TWD",
-   "airline": "IT",
-   "airline_name": "台灣虎航",
-   "flight_number": "IT210",
-   "stops": 0,
-   "return_stops": 0,
-   "source": {
-    "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE2302OSA03031?t=GK18033657001803378300000150TPEKIX18041154001804123800000200KIXTPE_1f145077660c5f57dfac334a55fc593a_22036&search_date=27112026&expected_price_uuid=01a21d1d-0367-8040-2f99-1907ef7cd6b1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jik4WjVYZ50jvmDJq3C2KQ&expected_price_source=share&expected_price_currency=twd&expected_price=8850"
-   },
-   "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-01T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-02"
   },
   {
-   "id": "f-TPE-KIX-2027-03-08-2027-03-16-round_trip",
+   "id": "f-TPE-KIX-2027-03-10-2027-03-17-round_trip",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1907,10 +2313,10 @@
    "dest_name": "大阪",
    "origin_airport": "TPE",
    "dest_airport": "KIX",
-   "depart": "2027-03-08",
-   "return": "2027-03-16",
+   "depart": "2027-03-10",
+   "return": "2027-03-17",
    "trip": "round_trip",
-   "price": 8215,
+   "price": 8541,
    "currency": "TWD",
    "airline": "GK",
    "airline_name": "捷星日本",
@@ -1920,11 +2326,11 @@
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE0803OSA16031?t=GK18045297001804542300000150TPEKIX18052089001805217300000200KIXTPE_a24d8fb790ee8b467d4e077840e0bc75_20468&search_date=27112026&expected_price_uuid=01a21d70-8b3e-8040-ac76-e20fd38f156d&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3Pr81yciMBwLxtmGdj2xqA&expected_price_source=share&expected_price_currency=twd&expected_price=8215"
+    "url": "https://www.aviasales.com/search/TPE1003OSA17031?t=IT18047025001804715100000150TPEKIX18052830001805291400000200KIXTPE_9f780e10e34aa4326b807af83623e77a_21423&search_date=30112026&expected_price_uuid=01a22d6a-6621-8040-a6dd-5b8745334c17&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4oTC-47csIul0n54j0zxzQ&expected_price_source=share&expected_price_currency=twd&expected_price=8541"
    },
-   "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-01T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-03"
   },
   {
@@ -1952,12 +2358,12 @@
     "url": "https://www.aviasales.com/search/TPE2712SPK1?t=FD17983509001798368000000225TPECTS_322b984171431121726d883751775eb4_13914&search_date=28112026&expected_price_uuid=01a22023-1a9e-8030-a74e-9151a593864f&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NjAI2c6KSs1-lse8nNX5uw&expected_price_source=share&expected_price_currency=twd&expected_price=5591"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2026-12"
   },
   {
-   "id": "f-TPE-CTS-2026-12-01-2026-12-05-round_trip",
+   "id": "f-TPE-CTS-2027-05-11-one_way",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1965,28 +2371,57 @@
    "dest_name": "札幌",
    "origin_airport": "TPE",
    "dest_airport": "CTS",
-   "depart": "2026-12-01",
-   "return": "2026-12-05",
-   "trip": "round_trip",
-   "price": 9749,
+   "depart": "2027-05-11",
+   "return": null,
+   "trip": "one_way",
+   "price": 4521,
    "currency": "TWD",
-   "airline": "VZ",
-   "airline_name": "VietJet",
-   "flight_number": "VZ570",
+   "airline": "TR",
+   "airline_name": "酷航",
+   "flight_number": "TR892",
    "stops": 0,
+   "return_stops": null,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Kiwi.com",
+    "url": "https://www.aviasales.com/search/TPE1105SPK1?t=TR18100404001810058100000235TPECTS_d8aca0e491ba8fbf7a69dfa03bb9407c_11252&search_date=28112026&expected_price_uuid=01a21fe9-d0b5-8040-a50b-e040b1a4bace&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oxh-dUHEQ6ybOkmsv5oyMQ&expected_price_source=share&expected_price_currency=twd&expected_price=4521"
+   },
+   "observed_on": "2026-11-28",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-02T15:59:59Z",
+   "month": "2027-05"
+  },
+  {
+   "id": "f-TPE-CTS-2026-12-09-2026-12-16-round_trip",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "SPK",
+   "dest_name": "札幌",
+   "origin_airport": "TPE",
+   "dest_airport": "CTS",
+   "depart": "2026-12-09",
+   "return": "2026-12-16",
+   "trip": "round_trip",
+   "price": 10348,
+   "currency": "TWD",
+   "airline": "LJ",
+   "airline_name": "真航空",
+   "flight_number": "LJ578",
+   "stops": 1,
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE0112SPK05121?t=IT17961036001796120700000225TPECTS17964717001796484900000280CTSTPE_ee3b67b941bf8f87943000c94cca134d_24323&search_date=26112026&expected_price_uuid=01a21870-60af-8040-295c-d0780cfa8b9f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OUUU-Btx_WoToZ3UGZQagQ&expected_price_source=share&expected_price_currency=twd&expected_price=9749"
+    "agency": "Gotogate",
+    "url": "https://www.aviasales.com/search/TPE0912SPK16121?t=TR17967840001796832600000750TPEPUSCTS17974449001797458700000290CTSTPE_e44cfe56249a1ad546d099fd42a7db54_25789&search_date=29112026&expected_price_uuid=01a228b5-b81e-8040-2cf2-f2c9f60d9206&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LEWZAPYj0-5_c7x6vE8JSw&expected_price_source=share&expected_price_currency=twd&expected_price=10348"
    },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-11-29",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-03T15:59:59Z",
    "month": "2026-12"
   },
   {
-   "id": "f-TPE-CTS-2027-01-02-2027-01-12-round_trip",
+   "id": "f-TPE-CTS-2027-01-01-2027-01-10-round_trip",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -1994,10 +2429,10 @@
    "dest_name": "札幌",
    "origin_airport": "TPE",
    "dest_airport": "CTS",
-   "depart": "2027-01-02",
-   "return": "2027-01-12",
+   "depart": "2027-01-01",
+   "return": "2027-01-10",
    "trip": "round_trip",
-   "price": 9868,
+   "price": 10495,
    "currency": "TWD",
    "airline": "TR",
    "airline_name": "酷航",
@@ -2007,10 +2442,10 @@
    "source": {
     "name": "Aviasales",
     "agency": "Kiwi.com",
-    "url": "https://www.aviasales.com/search/TPE0201SPK12011?t=FD17988921001798909200000225TPECTS17997624001799776500000295CTSTPE_3d1bb3e4a2373cde580212ff201739fc_24557&search_date=28112026&expected_price_uuid=01a22113-1eaf-8040-a04d-67d3e92cb94e&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c5mmj8wa5v_dOkFX2c-LzA&expected_price_source=share&expected_price_currency=twd&expected_price=9868"
+    "url": "https://www.aviasales.com/search/TPE0101SPK10011?t=FD17988057001798822800000225TPECTS17995896001799603700000295CTSTPE_bd924d9d35c7611b9070175a9c221b77_26118&search_date=28112026&expected_price_uuid=01a22117-94f6-8040-2212-0727bd553f7f&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ap84zwnXGYbmhdpPHrUHoQ&expected_price_source=share&expected_price_currency=twd&expected_price=10495"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-01"
   },
@@ -2026,21 +2461,21 @@
    "depart": "2027-02-13",
    "return": "2027-02-21",
    "trip": "round_trip",
-   "price": 13270,
+   "price": 13010,
    "currency": "TWD",
    "airline": "MM",
    "airline_name": "樂桃",
-   "flight_number": "MM620",
+   "flight_number": "MM24",
    "stops": 1,
    "return_stops": 1,
    "source": {
     "name": "Aviasales",
-    "agency": "Mytrip.com",
-    "url": "https://www.aviasales.com/search/TPE1302SPK21021?t=GK18024855001802546400000955TPENRTCTS18031968001803259800001110CTSNRTTPE_ec7536218006cdd9d2baff5c413d2421_33069&search_date=29112026&expected_price_uuid=01a22775-b452-8040-abd5-39dbcca6bc21&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o8D1DGb3wHLYI_FcL1lLNQ&expected_price_source=share&expected_price_currency=twd&expected_price=13270"
+    "agency": "eSky",
+    "url": "https://www.aviasales.com/search/TPE1302SPK21021?t=MM18025116001802547600000540TPEKIXCTS18032418001803286500000805CTSNRTHNDTPE_25b2e91ee0d48e0480a99c4b5d456c9e_32533&search_date=01122026&expected_price_uuid=01a23085-8272-8040-6421-1202a2ca3fae&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bhepFPHeRsbc0RSKYOJGgg&expected_price_source=share&expected_price_currency=twd&expected_price=13010"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2027-02"
   },
   {
@@ -2068,7 +2503,7 @@
     "url": "https://www.aviasales.com/search/TPE2703SPK04041?t=IT18061260001806143100000225TPECTS18068403001806852000000255CTSTPE_bdb87801c31cd06d9e7390179245ae6d_33292&search_date=27112026&expected_price_uuid=01a21d84-96b2-8040-a2d1-7c7431efa7bf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cOZA9__SUtfq5AM4GQeEug&expected_price_source=share&expected_price_currency=twd&expected_price=13361"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-03"
   },
@@ -2084,7 +2519,7 @@
    "depart": "2027-04-03",
    "return": "2027-04-11",
    "trip": "round_trip",
-   "price": 16006,
+   "price": 16210,
    "currency": "TWD",
    "airline": "5J",
    "airline_name": "宿霧太平洋",
@@ -2093,16 +2528,16 @@
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Vayama",
-    "url": "https://www.aviasales.com/search/TPE0304SPK11041?t=5J18067221001806771000000755TPEMNLCTS18074544001807466400000260CTSTPE_c1f7af4e695692836c4506d52049ae4d_39882&search_date=27112026&expected_price_uuid=01a21d85-0ca5-8040-20c7-5b377f31f247&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mQytgFlPmULPlZ8WzEDsdA&expected_price_source=share&expected_price_currency=twd&expected_price=16006"
+    "agency": "Wingie",
+    "url": "https://www.aviasales.com/search/TPE0304SPK11041?t=5J18067221001806771000000755TPEMNLCTS18074340001807446300000265CTSTPE_6e88c92fae6170dc409ebaf3586c0f6e_40660&search_date=30112026&expected_price_uuid=01a22d51-4b99-8040-2cfe-ab24a5e7d0d4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cz_j91_KASE6MQHPxxco4Q&expected_price_source=share&expected_price_currency=twd&expected_price=16210"
    },
-   "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-01T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-04"
   },
   {
-   "id": "f-TPE-NRT-2026-12-28-one_way",
+   "id": "f-TPE-NRT-2026-12-27-one_way",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -2110,24 +2545,24 @@
    "dest_name": "東京",
    "origin_airport": "TPE",
    "dest_airport": "NRT",
-   "depart": "2026-12-28",
+   "depart": "2026-12-27",
    "return": null,
    "trip": "one_way",
-   "price": 3801,
+   "price": 3624,
    "currency": "TWD",
-   "airline": "TR",
-   "airline_name": "酷航",
-   "flight_number": "TR874",
+   "airline": "IT",
+   "airline_name": "台灣虎航",
+   "flight_number": "IT200",
    "stops": 0,
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/TPE2812TYO1?t=TR17984682001798482600000180TPENRT_86b8f6dc04c65bae82baa2043a2dc6bd_9494&search_date=26112026&expected_price_uuid=01a217fd-e4ed-8031-2942-4049cb66f8cb&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=84kBNeQOG4M9D1Y07itpcw&expected_price_source=share&expected_price_currency=twd&expected_price=3801"
+    "agency": "Trip.com",
+    "url": "https://www.aviasales.com/search/TPE2712TYO1?t=IT17983533001798367700000180TPENRT_f78cdfac1c925755ddff49b5dd085273_9084&search_date=30112026&expected_price_uuid=01a22db3-0a3f-8030-6300-2bb57e0ab091&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cPmD9A231M4_FFVRwbRKaA&expected_price_source=share&expected_price_currency=twd&expected_price=3624"
    },
-   "observed_on": "2026-11-26",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-11-30T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -2155,7 +2590,7 @@
     "url": "https://www.aviasales.com/search/TPE1901TYO1?t=MM18003405001800369000000415TPEOKANRT_3f6b51d8405b1c1a3d8f7bd32b97e56e_11436&search_date=27112026&expected_price_uuid=01a21c38-a8ba-8040-a445-383d6018a73e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZQ-_ldhZDyfaAzOg2Ul3zg&expected_price_source=share&expected_price_currency=twd&expected_price=4586"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-01"
   },
@@ -2184,12 +2619,12 @@
     "url": "https://www.aviasales.com/search/TPE1702TYO1?t=TR18028743001802889000000185TPENRT_6f3f7c319354024bea575bf1e1703e76_11014&search_date=27112026&expected_price_uuid=01a21d45-c2e2-8030-e50e-9bf618b319de&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FxA1qBqye38gX0hGl_y53w&expected_price_source=share&expected_price_currency=twd&expected_price=4423"
    },
    "observed_on": "2026-11-27",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-01T15:59:59Z",
    "month": "2027-02"
   },
   {
-   "id": "f-TPE-NRT-2027-03-10-one_way",
+   "id": "f-TPE-NRT-2027-03-16-one_way",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -2197,10 +2632,10 @@
    "dest_name": "東京",
    "origin_airport": "TPE",
    "dest_airport": "NRT",
-   "depart": "2027-03-10",
+   "depart": "2027-03-16",
    "return": null,
    "trip": "one_way",
-   "price": 4283,
+   "price": 4247,
    "currency": "TWD",
    "airline": "TR",
    "airline_name": "酷航",
@@ -2209,12 +2644,12 @@
    "return_stops": null,
    "source": {
     "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE1003TYO1?t=TR18046614001804676100000185TPENRT_6745eb75d68aa4c41face310125e2ee7_10725&search_date=30112026&expected_price_uuid=01a22aca-fc74-8040-6fce-f5230ad2f02b&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e6mqHTfu8NLSJJHs6jdH8A&expected_price_source=share&expected_price_currency=twd&expected_price=4283"
+    "agency": "Kiwi.com",
+    "url": "https://www.aviasales.com/search/TPE1603TYO1?t=TR18051798001805194500000185TPENRT_e9c1e64721fc21496930a66af76c0e00_10623&search_date=01122026&expected_price_uuid=01a22f5b-acd3-8040-a325-3330a26cb979&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e6mqHTfu8NLSJJHs6jdH8A&expected_price_source=share&expected_price_currency=twd&expected_price=4247"
    },
-   "observed_on": "2026-11-30",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-04T15:59:59Z",
+   "observed_on": "2026-12-01",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-05T15:59:59Z",
    "month": "2027-03"
   },
   {
@@ -2242,7 +2677,7 @@
     "url": "https://www.aviasales.com/search/TPE1004TYO1?t=IT18073671001807382100000190TPENRT_54f8b53c021d080f2094525322f52ae9_12410&search_date=29112026&expected_price_uuid=01a2293c-a3dd-8030-65bc-0089a588f65f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=J2gr5eyv7hDBLkIuSl3erQ&expected_price_source=share&expected_price_currency=twd&expected_price=4975"
    },
    "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-03T15:59:59Z",
    "month": "2027-04"
   },
@@ -2258,21 +2693,21 @@
    "depart": "2026-12-05",
    "return": "2026-12-13",
    "trip": "round_trip",
-   "price": 8878,
+   "price": 9592,
    "currency": "TWD",
-   "airline": "TR",
-   "airline_name": "酷航",
-   "flight_number": "TR874",
-   "stops": 0,
+   "airline": "VZ",
+   "airline_name": "VietJet",
+   "flight_number": "VZ568",
+   "stops": 1,
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
     "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE0512TYO13121?t=TR17964807001796495400000185TPENRT17971638001797174600000240NRTTPE_9ac6f6382f87cf73620287a9aa263b3f_22124&search_date=29112026&expected_price_uuid=01a22865-cdfa-8040-a6ac-377034c41a37&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W2wM1INZtM7g-JjeBrMRCA&expected_price_source=share&expected_price_currency=twd&expected_price=8878"
+    "url": "https://www.aviasales.com/search/TPE0512TYO13121?t=TR17964819001796509500000400TPEOKANRT17971638001797174600000240NRTTPE_03ef43b45de72e6e5a5b6bc4d39c8631_24061&search_date=30112026&expected_price_uuid=01a22d36-f513-8040-6146-ded42a3c268f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MHi4qSzsZ5XwKvV3sDRFCg&expected_price_source=share&expected_price_currency=twd&expected_price=9592"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2026-12"
   },
   {
@@ -2287,7 +2722,7 @@
    "depart": "2027-01-06",
    "return": "2027-01-11",
    "trip": "round_trip",
-   "price": 9257,
+   "price": 9231,
    "currency": "TWD",
    "airline": "IT",
    "airline_name": "台灣虎航",
@@ -2297,15 +2732,15 @@
    "source": {
     "name": "Aviasales",
     "agency": "Kupi.com",
-    "url": "https://www.aviasales.com/search/TPE0601TYO11011?t=TR17992596001799315700000875TPEOKANRT17996694001799680500000245NRTTPE_135e0da4ca6eba646ccdd06b14676873_23205&search_date=30112026&expected_price_uuid=01a22a6a-0db0-8030-6881-eb98b56d1f81&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B6qg1g8Y7mjxAwGJagtiZA&expected_price_source=share&expected_price_currency=twd&expected_price=9257"
+    "url": "https://www.aviasales.com/search/TPE0601TYO11011?t=TR17992596001799315700000875TPEOKANRT17996694001799680500000245NRTTPE_135e0da4ca6eba646ccdd06b14676873_23205&search_date=30112026&expected_price_uuid=01a22a6a-0db0-8030-6881-eb98b56d1f81&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B6qg1g8Y7mjxAwGJagtiZA&expected_price_source=share&expected_price_currency=twd&expected_price=9231"
    },
    "observed_on": "2026-11-30",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-01"
   },
   {
-   "id": "f-TPE-NRT-2027-02-06-2027-02-13-round_trip",
+   "id": "f-TPE-NRT-2027-02-17-2027-02-21-round_trip",
    "kind": "flight",
    "origin": "TPE",
    "origin_name": "台北",
@@ -2313,24 +2748,24 @@
    "dest_name": "東京",
    "origin_airport": "TPE",
    "dest_airport": "NRT",
-   "depart": "2027-02-06",
-   "return": "2027-02-13",
+   "depart": "2027-02-17",
+   "return": "2027-02-21",
    "trip": "round_trip",
-   "price": 15742,
+   "price": 9493,
    "currency": "TWD",
-   "airline": "GK",
-   "airline_name": "捷星日本",
-   "flight_number": "GK016",
+   "airline": "TR",
+   "airline_name": "酷航",
+   "flight_number": "TR874",
    "stops": 0,
    "return_stops": 0,
    "source": {
     "name": "Aviasales",
-    "agency": "Farera",
-    "url": "https://www.aviasales.com/search/TPE0602TYO13021?t=MM18019323001801947300000190TPENRT18024975001802508900000250HNDTPE_e98c88748848fcad82d1b7ccd9e330c1_39231&search_date=29112026&expected_price_uuid=01a2278f-47a4-8040-2a1a-a169e00a5a9d&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6tEGhJSf70pcb-I9j43fQw&expected_price_source=share&expected_price_currency=twd&expected_price=15742"
+    "agency": "Kiwi.com",
+    "url": "https://www.aviasales.com/search/TPE1702TYO21021?t=GK18028743001802889000000185TPENRT18032487001803259800000245NRTTPE_88bcefba6563ed3864e6aa7d0cef50ca_23799&search_date=30112026&expected_price_uuid=01a22cb0-134a-8040-6903-7f4c2c210882&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vEbqiSUN9xAI8eKCEWR8oA&expected_price_source=share&expected_price_currency=twd&expected_price=9493"
    },
-   "observed_on": "2026-11-29",
-   "fetched_at": "2026-11-30T05:41:19Z",
-   "expires_at": "2026-12-03T15:59:59Z",
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
    "month": "2027-02"
   },
   {
@@ -2358,7 +2793,7 @@
     "url": "https://www.aviasales.com/search/TPE3103TYO09041?t=SL18064755001806491700000210TPENRT18072912001807302300000245NRTTPE_f5cb18f1dad8299550fd1adbf359e961_27098&search_date=28112026&expected_price_uuid=01a2221d-0f96-8040-2df6-6e5d4c74560d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uWhT68YRzz9cP4q7z8Chbg&expected_price_source=share&expected_price_currency=twd&expected_price=10889"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-03"
   },
@@ -2387,9 +2822,38 @@
     "url": "https://www.aviasales.com/search/TPE0104TYO10041?t=IT18065814001806596400000190TPENRT18073347001807344000000215HNDTPE_da358646f9355fa65b24bed5655d9c60_28957&search_date=28112026&expected_price_uuid=01a2221e-2a7e-8040-a0ba-0faaff3c3dc6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ophSoJ-OPfpOQlhu8lVGPg&expected_price_source=share&expected_price_currency=twd&expected_price=11636"
    },
    "observed_on": "2026-11-28",
-   "fetched_at": "2026-11-30T05:41:19Z",
+   "fetched_at": "2026-12-01T13:39:48Z",
    "expires_at": "2026-12-02T15:59:59Z",
    "month": "2027-04"
+  },
+  {
+   "id": "f-TPE-NRT-2027-05-14-2027-05-18-round_trip",
+   "kind": "flight",
+   "origin": "TPE",
+   "origin_name": "台北",
+   "dest": "TYO",
+   "dest_name": "東京",
+   "origin_airport": "TPE",
+   "dest_airport": "NRT",
+   "depart": "2027-05-14",
+   "return": "2027-05-18",
+   "trip": "round_trip",
+   "price": 8081,
+   "currency": "TWD",
+   "airline": "SL",
+   "airline_name": "泰國獅航",
+   "flight_number": "SL394",
+   "stops": 0,
+   "return_stops": 0,
+   "source": {
+    "name": "Aviasales",
+    "agency": "Mytrip.com",
+    "url": "https://www.aviasales.com/search/TPE1405TYO18051?t=SL18102966001810311600000190TPENRT18106608001810671900000245NRTTPE_05d0ab5cbaf99c27951756c225a76745_20231&search_date=30112026&expected_price_uuid=01a22bc9-16ac-8040-a59b-b92209c4f0bb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hs2RWNJLP1CH1joWMt4HMg&expected_price_source=share&expected_price_currency=twd&expected_price=8081"
+   },
+   "observed_on": "2026-11-30",
+   "fetched_at": "2026-12-01T13:39:48Z",
+   "expires_at": "2026-12-04T15:59:59Z",
+   "month": "2027-05"
   }
  ]
 }
