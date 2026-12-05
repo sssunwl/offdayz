@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 20:27 HKT",
+  "updated_at": "2026-12-05 13:38 HKT",
   "routes": [
     {
       "key": "HKG_TPE",
@@ -11,21 +11,21 @@
       "months": [
         {
           "month": "2026-12",
-          "price": 1121,
-          "date": "2026-12-31",
-          "airline": "香港快運",
+          "price": 1071,
+          "date": "2026-12-15",
+          "airline": "北部灣航空",
           "is_cheapest": false,
-          "return_date": "2027-01-06",
+          "return_date": "2026-12-18",
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
             "samples": 90,
-            "median": 1127.0,
+            "median": 1121.5,
             "p10": 1016.0,
             "min": 962,
             "max": 1512,
-            "percentile": 48,
-            "vs_median_pct": -1,
+            "percentile": 33,
+            "vs_median_pct": -5,
             "verdict": "normal"
           }
         },
@@ -59,8 +59,8 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 77,
-            "median": 1205,
+            "samples": 78,
+            "median": 1205.0,
             "p10": 1111.0,
             "min": 1089,
             "max": 2048,
@@ -79,14 +79,34 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 53,
-            "median": 1134,
+            "samples": 54,
+            "median": 1134.0,
             "p10": 1020.0,
             "min": 1020,
             "max": 2041,
             "percentile": 13,
             "vs_median_pct": -9,
             "verdict": "good"
+          }
+        },
+        {
+          "month": "2027-04",
+          "price": 1066,
+          "date": "2027-04-28",
+          "airline": "香港快運",
+          "is_cheapest": false,
+          "return_date": "2027-05-04",
+          "is_round_trip": true,
+          "baseline": {
+            "n_days": 90,
+            "samples": 16,
+            "median": 1163.5,
+            "p10": 1153.0,
+            "min": 1066,
+            "max": 1254,
+            "percentile": 0,
+            "vs_median_pct": -8,
+            "verdict": "great"
           }
         }
       ]
@@ -141,7 +161,7 @@
         },
         {
           "month": "2027-04",
-          "price": 1923,
+          "price": 1924,
           "date": "2027-04-19",
           "airline": "香港快運",
           "is_cheapest": false,
@@ -149,34 +169,14 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 33,
-            "median": 1969,
+            "samples": 34,
+            "median": 1969.0,
             "p10": 1861.0,
             "min": 1861,
             "max": 1989,
-            "percentile": 42,
+            "percentile": 44,
             "vs_median_pct": -2,
             "verdict": "normal"
-          }
-        },
-        {
-          "month": "2027-05",
-          "price": 1981,
-          "date": "2027-05-03",
-          "airline": "香港快運",
-          "is_cheapest": false,
-          "return_date": "2027-05-13",
-          "is_round_trip": true,
-          "baseline": {
-            "n_days": 90,
-            "samples": 3,
-            "median": 1981,
-            "p10": 1981.0,
-            "min": 1981,
-            "max": 1981,
-            "percentile": 0,
-            "vs_median_pct": 0,
-            "verdict": "unknown"
           }
         }
       ]
@@ -199,8 +199,8 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 81,
-            "median": 1114,
+            "samples": 82,
+            "median": 1114.0,
             "p10": 1000.0,
             "min": 972,
             "max": 1916,
@@ -220,12 +220,12 @@
           "baseline": {
             "n_days": 90,
             "samples": 47,
-            "median": 1326,
+            "median": 1086,
             "p10": 995.6,
             "min": 995,
             "max": 2149,
             "percentile": 17,
-            "vs_median_pct": -22,
+            "vs_median_pct": -5,
             "verdict": "good"
           }
         },
@@ -239,14 +239,14 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 48,
-            "median": 1660.5,
+            "samples": 49,
+            "median": 1681,
             "p10": 1150.0,
             "min": 1150,
             "max": 2018,
-            "percentile": 71,
-            "vs_median_pct": 13,
-            "verdict": "high"
+            "percentile": 69,
+            "vs_median_pct": 11,
+            "verdict": "normal"
           }
         },
         {
@@ -259,13 +259,33 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 4,
-            "median": 1248.0,
+            "samples": 5,
+            "median": 1248,
             "p10": 1248.0,
             "min": 1248,
             "max": 1248,
             "percentile": 0,
             "vs_median_pct": 0,
+            "verdict": "unknown"
+          }
+        },
+        {
+          "month": "2027-04",
+          "price": 1066,
+          "date": "2027-04-28",
+          "airline": "香港快運",
+          "is_cheapest": false,
+          "return_date": "2027-05-05",
+          "is_round_trip": true,
+          "baseline": {
+            "n_days": 90,
+            "samples": 9,
+            "median": 1708,
+            "p10": 1176.4,
+            "min": 1066,
+            "max": 1709,
+            "percentile": 0,
+            "vs_median_pct": -38,
             "verdict": "unknown"
           }
         }
@@ -291,12 +311,12 @@
             "n_days": 90,
             "samples": 88,
             "median": 1249.0,
-            "p10": 1041.0,
+            "p10": 1058.7,
             "min": 984,
             "max": 1745,
-            "percentile": 11,
+            "percentile": 10,
             "vs_median_pct": -15,
-            "verdict": "good"
+            "verdict": "great"
           }
         },
         {
@@ -311,7 +331,7 @@
             "n_days": 90,
             "samples": 87,
             "median": 1305,
-            "p10": 1144.8,
+            "p10": 1136.6,
             "min": 956,
             "max": 2001,
             "percentile": 1,
@@ -349,13 +369,13 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 63,
-            "median": 1512,
+            "samples": 64,
+            "median": 1496.5,
             "p10": 1262.0,
             "min": 1255,
             "max": 1962,
             "percentile": 13,
-            "vs_median_pct": -12,
+            "vs_median_pct": -11,
             "verdict": "good"
           }
         },
@@ -369,8 +389,8 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 3,
-            "median": 1455,
+            "samples": 4,
+            "median": 1455.0,
             "p10": 1455.0,
             "min": 1455,
             "max": 1455,
@@ -399,12 +419,12 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 34,
-            "median": 2171.0,
+            "samples": 35,
+            "median": 2171,
             "p10": 2032.0,
             "min": 2032,
             "max": 3580,
-            "percentile": 21,
+            "percentile": 20,
             "vs_median_pct": -6,
             "verdict": "good"
           }
@@ -429,9 +449,9 @@
           "is_round_trip": true,
           "baseline": {
             "n_days": 90,
-            "samples": 40,
-            "median": 2087.0,
-            "p10": 1434.4,
+            "samples": 41,
+            "median": 2087,
+            "p10": 1213.0,
             "min": 1213,
             "max": 2344,
             "percentile": 0,
@@ -454,7 +474,7 @@
             "p10": 1433.0,
             "min": 1433,
             "max": 1785,
-            "percentile": 87,
+            "percentile": 84,
             "vs_median_pct": 17,
             "verdict": "high"
           }
@@ -485,9 +505,9 @@
         "code": "KHH"
       },
       {
-        "price": 1084,
-        "name": "YIW",
-        "code": "YIW"
+        "price": 1071,
+        "name": "台北",
+        "code": "TPE"
       }
     ],
     "TPE": [
