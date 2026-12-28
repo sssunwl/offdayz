@@ -66,3 +66,9 @@ v2 成果已提交到分支 `feat/v2-redesign`，並合併 origin/main（本機�
 改版仍未部署上線。
 
 同日合併資料基準線後，首頁出發地按鈕已由寫死的香港／台北改為依航線資料動態產生，補回原本看不到的沖繩出發兩條航線；Hero 最低價則固定使用有彙整資料的出發地，避免切到沖繩時空白。重跑 Node 14 項與 Python 10 項測試均通過，六個主要路徑在 1180px／375px 驗收無錯誤或橫向溢出；完整紀錄見 [QA.md](QA.md)。目前 `feat/v2-redesign` 已與遠端同名分支同步，下一步仍是審閱、合併主線及部署驗收。
+
+## 旅行筆記(2026-12-28)
+
+`docs/stories/` 收錄 IG @offdayz_ 已發佈的帖文與 Reel，同一地點的圖文和影片合成一頁。
+新增一篇：在 `tools/stories.json` 最上面加一筆 → `python3 tools/build_stories.py --import`(需要本機 SonaSNS-Platform 的原圖與 `organic/posts.json`)。
+首頁顯示清單最前面四篇；`until` 過後自動標「已結束」。頁面由產生器輸出，不要手改。影片走 github.io 網址，因為 Worker 不轉送 Range。

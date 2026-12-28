@@ -1,0 +1,60 @@
+/* 旅行筆記:只用 sosol.css／magazine.css 的 token */
+.st-intro{margin:24px 0 22px}
+.st-intro h1,.st-open h1{font:900 clamp(30px,4.6vw,48px)/1.25 var(--serif-zh);color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.st-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px}
+.st-card{display:flex;flex-direction:column;gap:6px;color:var(--ink);text-decoration:none}
+.st-card[hidden]{display:none}
+.st-pic{position:relative;display:block;background:#fffdf7;padding:7px 7px 18px;box-shadow:0 14px 24px -14px rgba(60,40,20,.55);transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.st-pic img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.st-card:hover .st-pic{transform:translateY(-4px) rotate(-.6deg)}
+.st-card:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.st-film,.st-over{position:absolute;left:14px;bottom:26px;background:var(--ink);color:#fffdf7;font:700 12px/1 var(--type);padding:6px 8px}
+.st-over{left:auto;right:14px;bottom:auto;top:14px;background:var(--paper);color:var(--ink)}
+.st-meta{font:700 12px/1.5 var(--type);color:var(--muted);margin-top:4px}
+.st-card b{font:900 17px/1.45 var(--serif-zh);color:var(--navy)}
+.st-card:hover b{color:var(--blue)}
+.st-filter{flex-wrap:wrap}
+
+.st-open{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:34px;align-items:center;margin:28px 0 10px}
+.st-cover{transform:rotate(-1deg);padding-bottom:22px}
+.st-cover.photo-print img{aspect-ratio:4/5;height:auto}
+.st-facts{display:flex;flex-wrap:wrap;gap:12px 28px;margin:20px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+.st-facts dt{font:700 12px var(--type);color:var(--muted)}
+.st-facts dd{margin:2px 0 0;font-weight:700}
+.st-ended{margin:16px 0 0;padding:10px 14px;border:1.5px solid var(--coral);color:var(--ink);font-weight:700}
+.st-body{margin-top:26px}
+.st-body.has-reel{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:start}
+.st-reel{grid-column:2;grid-row:1;margin:14px 0 0;position:sticky;top:96px}
+.st-reel video{display:block;width:100%;aspect-ratio:9/16;background:var(--ink);box-shadow:0 18px 30px -16px rgba(60,40,20,.6)}
+.st-reel figcaption{font:12px/1.6 var(--type);color:var(--muted);margin-top:8px}
+.st-text{max-width:40em;font-size:17px;line-height:1.9}
+.has-reel .st-text{grid-column:1;grid-row:1}
+.st-text h2{display:flex;align-items:baseline;gap:10px;font:900 21px/1.5 var(--serif-zh);color:var(--navy);margin:30px 0 8px}
+.st-text h3{font:900 18px/1.5 var(--serif-zh);margin:24px 0 6px}
+.st-n{font:800 22px/1 var(--serif);color:var(--blue)}
+.st-text p{margin:0 0 10px}
+.st-text ul{margin:0 0 14px;padding:0;list-style:none}
+.st-text li{padding:7px 0;border-bottom:1px dotted var(--muted)}
+.st-text .st-igs{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px}
+.st-ig{color:var(--blue);font-weight:700}
+
+.st-slides{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 18px}
+.st-slides a{flex:0 0 min(300px,78vw);scroll-snap-align:start;box-shadow:0 12px 20px -14px rgba(60,40,20,.6)}
+.st-slides img{display:block;width:100%;height:auto}
+.st-src{margin-top:26px;font-size:14px;line-height:1.7}
+.st-src h2{font:900 16px/1.5 var(--serif-zh);margin:0 0 4px}
+.st-src ul{margin:0;padding-left:1.2em}
+.st-src a{color:var(--ink);overflow-wrap:anywhere}
+
+@media(max-width:900px){.st-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.st-grid.st-home{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  .st-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+  .st-card b{font-size:15px}
+  .st-open{grid-template-columns:minmax(0,1fr);gap:22px}
+  .st-cover{max-width:300px;margin-inline:auto}
+  .st-body.has-reel{display:block}
+  .st-reel{position:static;max-width:300px;margin:0 auto 20px}
+}
+@media(prefers-reduced-motion:reduce){.st-card:hover .st-pic{transform:none}.st-pic{transition:none}}
+/* 段頭的空 ::before 會被 flex gap 推開,筆記頁沒有頁碼,拿掉 */
+.feature-sheet .mag-heading::before{content:none}

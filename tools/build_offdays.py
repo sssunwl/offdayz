@@ -368,7 +368,7 @@ def page_head(title, desc, canonical, depth, masthead=True):
     <a class="brand" href="{up}">Off<i>Dayz</i></a>
     <nav class="desktop-nav" aria-label="主要導覽">
       <a href="{up}">首頁</a>
-      <a href="{up}offdays/" aria-current="page">放假去哪</a>
+      <a href="{up}offdays/" aria-current="page">放假去哪</a><a href="{up}stories/">旅行筆記</a>
       <a href="{up}destinations/">目的地</a>
       <a href="{up}seasonal/">季節限定</a>
       <a href="{up}calendar/">假期年曆</a>
@@ -379,7 +379,7 @@ def page_head(title, desc, canonical, depth, masthead=True):
     </div>
   </div>
   <nav class="drop-nav shell" id="dropNav" aria-label="手機導覽" hidden>
-    <a href="{up}">首頁</a><a href="{up}offdays/" aria-current="page">放假去哪</a>
+    <a href="{up}">首頁</a><a href="{up}offdays/" aria-current="page">放假去哪</a><a href="{up}stories/">旅行筆記</a>
     <a href="{up}destinations/">目的地</a><a href="{up}seasonal/">季節限定</a>
     <a href="{up}calendar/">假期年曆</a>
   </nav>
@@ -400,7 +400,7 @@ def page_foot(depth, updated):
         <p>放假，去哪？先看你什麼時候有假，再看這段假最適合去哪裡。</p>
       </div>
       <div class="footer-col"><strong>逛逛</strong>
-        <a href="{up}offdays/">放假去哪</a><a href="{up}calendar/">假期年曆</a>
+        <a href="{up}offdays/">放假去哪</a><a href="{up}stories/">旅行筆記</a><a href="{up}calendar/">假期年曆</a>
         <a href="{up}destinations/">目的地</a><a href="{up}seasonal/">季節限定</a>
       </div>
       <div class="footer-col"><strong>關於</strong>

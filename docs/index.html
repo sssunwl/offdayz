@@ -10,6 +10,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☀️</text></svg>">
 <link rel="stylesheet" href="assets/sosol.css">
   <link rel="stylesheet" href="assets/magazine.css">
+  <link rel="stylesheet" href="stories/stories.css">
 </head>
 <body>
 <!-- 入境章墨色(②油墨印台,SS 2026-11-13 定):線條清楚、一邊濃一邊淡、少量缺墨。章約 120px、線 4–5px -->
@@ -41,7 +42,7 @@
     <nav class="desktop-nav" aria-label="主要導覽">
       <a href="./" aria-current="page">首頁</a>
       
-      <a href="offdays/">放假去哪</a><a href="destinations/">目的地</a><a href="places/">口袋地點</a>
+      <a href="offdays/">放假去哪</a><a href="stories/">旅行筆記</a><a href="destinations/">目的地</a><a href="places/">口袋地點</a>
       <a href="seasonal/">季節限定</a>
       <a href="calendar/">假期年曆</a>
     </nav>
@@ -52,7 +53,7 @@
   </div>
   <nav class="drop-nav shell" id="dropNav" aria-label="手機導覽" hidden>
     <a href="./" aria-current="page">首頁</a>
-    <a href="offdays/">放假去哪</a><a href="destinations/">目的地</a><a href="places/">口袋地點</a>
+    <a href="offdays/">放假去哪</a><a href="stories/">旅行筆記</a><a href="destinations/">目的地</a><a href="places/">口袋地點</a>
     <a href="seasonal/">季節限定</a><a href="calendar/">假期年曆</a>
   </nav>
 </header>
@@ -67,12 +68,32 @@
 </section></div>
 <a class="boarding-pass" id="boardingPass" href="calendar/" aria-label="下一個共同連假，打開假期年曆"><div id="nextbox">假期資料整理中</div><span class="ticket-stub">SEAT 3A →</span></a>
 <nav class="sheet contents-sheet" id="contents" aria-label="本期目次"><h2 class="mag-heading">目次 <i>Contents</i></h2>
+<a class="toc-row" href="#stories"><span><b>旅行筆記</b><small>我們走過的地方，圖文和影片</small></span><span class="toc-dots"></span><strong>NEW</strong></a>
 <a class="toc-row" href="#offdays"><span><b>放假去哪</b><small>最近的連假與請假安排</small></span><span class="toc-dots"></span><strong>P.02</strong></a>
 <a class="toc-row" href="#destinations"><span><b>目的地</b><small>街角、交通與行前資料</small></span><span class="toc-dots"></span><strong>P.03</strong></a>
 <a class="toc-row" href="#places"><span><b>口袋地點</b><small>留給下一趟旅行的小收藏</small></span><span class="toc-dots"></span><strong>P.04</strong></a>
 <a class="toc-row" href="#seasonal"><span><b>季節限定</b><small>這個月份才遇得到的風景</small></span><span class="toc-dots"></span><strong>P.05</strong></a>
 <a class="toc-row" href="calendar/"><span><b>假期年曆</b><small>把大家的假期攤開來看</small></span><span class="toc-dots"></span><strong>P.06</strong></a>
 </nav>
+<!-- stories:start 由 tools/build_stories.py 產生 -->
+<section class="sheet" id="stories"><div class="section-head"><h2 class="mag-heading"><span>NEW</span>旅行筆記 <i>Travel Notes</i></h2><a class="section-link" href="stories/">翻閱全部 →</a></div><div class="st-grid st-home"><a class="st-card" href="stories/macau-xmas-2026/" data-series="walk" data-until="2027-01-10">
+<span class="st-pic"><img src="stories/macau-xmas-2026/cover.webp" alt="" width="900" height="1125" loading="lazy"></span>
+<span class="st-meta">實地走一趟 · 澳門</span>
+<b>澳門聖誕最後幾天，先看截止日</b>
+</a><a class="st-card" href="stories/macau-peninsula-xmas/" data-series="walk" data-until="2027-01-02">
+<span class="st-pic"><img src="stories/macau-peninsula-xmas/cover.webp" alt="" width="900" height="1125" loading="lazy"><span class="st-film">▶ 有影片</span></span>
+<span class="st-meta">實地走一趟 No.04 · 澳門</span>
+<b>澳門半島聖誕燈飾，加塔石市集</b>
+</a><a class="st-card" href="stories/macau-cotai-xmas/" data-series="walk" data-until="2027-01-03">
+<span class="st-pic"><img src="stories/macau-cotai-xmas/cover.webp" alt="" width="900" height="1125" loading="lazy"><span class="st-film">▶ 有影片</span></span>
+<span class="st-meta">實地走一趟 No.03 · 澳門</span>
+<b>澳門路氹聖誕，三個打卡點走路就到</b>
+</a><a class="st-card" href="stories/tst-xmas-lights/" data-series="walk" data-until="2027-01-05">
+<span class="st-pic"><img src="stories/tst-xmas-lights/cover.webp" alt="" width="900" height="1125" loading="lazy"><span class="st-film">▶ 有影片</span></span>
+<span class="st-meta">實地走一趟 No.02 · 香港</span>
+<b>尖沙咀海旁，一條路看完三個聖誕燈飾</b>
+</a></div></section>
+<!-- stories:end -->
 <section class="sheet" id="offdays"><div class="section-head"><h2 class="mag-heading"><span>P.02</span>放假去哪 <i>Off Days</i></h2><a class="section-link" href="offdays/">翻閱全部 →</a></div><div class="ticket-grid" id="offdayList">資料整理中</div></section>
 <section class="sheet" id="destinations"><div class="section-head"><h2 class="mag-heading"><span>P.03</span>目的地 <i>Destinations</i></h2><a class="section-link" href="destinations/">翻閱全部 →</a></div><div class="travel-grid" id="cityGrid">資料整理中</div></section>
 <section class="sheet" id="places"><div class="section-head"><h2 class="mag-heading"><span>P.04</span>口袋地點 <i>Pocket Places</i></h2><a class="section-link" href="places/">翻閱全部 →</a></div><div class="polaroid-grid" id="placePeek">資料整理中</div></section>
@@ -88,7 +109,7 @@
       </div>
       <div class="footer-col"><strong>逛逛</strong>
         
-        <a href="offdays/">放假去哪</a><a href="destinations/">目的地</a><a href="places/">口袋地點</a><a href="seasonal/">季節限定</a><a href="calendar/">假期年曆</a>
+        <a href="offdays/">放假去哪</a><a href="stories/">旅行筆記</a><a href="destinations/">目的地</a><a href="places/">口袋地點</a><a href="seasonal/">季節限定</a><a href="calendar/">假期年曆</a>
       </div>
       <div class="footer-col"><strong>關於</strong>
         <a href="https://www.instagram.com/offdayz_/" target="_blank" rel="noopener">Instagram</a>
@@ -102,6 +123,7 @@
 </footer>
 
 <script src="assets/site.js"></script>
+<script src="stories/stories.js"></script>
 <script>
 (async()=>{
  const {esc:e,getJSON:get}=SoSol,today=SoSol.todayISO();
