@@ -70,5 +70,8 @@ v2 成果已提交到分支 `feat/v2-redesign`，並合併 origin/main（本機�
 ## 旅行筆記(2026-12-28)
 
 `docs/stories/` 收錄 IG @offdayz_ 已發佈的帖文與 Reel，同一地點的圖文和影片合成一頁。
-新增一篇：在 `tools/stories.json` 最上面加一筆 → `python3 tools/build_stories.py --import`(需要本機 SonaSNS-Platform 的原圖與 `organic/posts.json`)。
-首頁顯示清單最前面四篇；`until` 過後自動標「已結束」。頁面由產生器輸出，不要手改。影片走 github.io 網址，因為 Worker 不轉送 Range。
+**自動更新**：Sona 每天 07:30、22:30（日本時間）抓完 IG 後，launchd `com.offdayz.stories` 跑 `tools/auto_stories.sh`，在專用工作區 `.worktrees/auto-stories`（固定跟 origin/main，不要在裡面改東西）把新發佈的圖文和 Reel 加進來並推上線。紀錄在 `~/Library/Logs/offdayz-stories.log`。
+
+- 圖文靠 Sona 內容計劃的 `published_url` 對原稿；Reel 靠文案第一行的 `No.xx` 對影片。對不到就不上站並跳 Mac 通知；確定不收的短碼加進 `tools/auto_stories.py` 的 `SKIP`。
+- 想改標題、相關連結，或加活動截止日 `until`（過後自動標「已結束」）：改 `docs/data/stories.json` 再跑 `python3 tools/build_stories.py`。
+- 首頁顯示最前面四篇。頁面由產生器輸出，不要手改。影片走 github.io 網址，因為 Worker 不轉送 Range。

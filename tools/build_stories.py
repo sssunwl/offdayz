@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """旅行筆記:把已發佈的 IG 帖文、Reel 整理成網頁。
 
-  python3 tools/build_stories.py --import   # 從 Sona 抓文案、圖、影片(需要本機有 Sona repo、cwebp、ffmpeg、Pillow)
+  python3 tools/build_stories.py --import [slug…]  # 匯入清單裡還沒匯入的;寫 slug 會重新匯入那幾篇
+                                                   # (需要本機有 Sona repo、cwebp、ffmpeg、Pillow)
   python3 tools/build_stories.py            # 只用 docs/data/stories.json 重新產生頁面
 
-清單在 tools/stories.json。只收已經在 IG 發佈的內容(posts.json 找不到短碼就中止)。
+平常不用手動:tools/auto_stories.py 會把新發佈的帖文自動加進 docs/data/stories.json。
+手動清單在 tools/stories.json。只收已經在 IG 發佈的內容(posts.json 找不到短碼就中止)。
 """
 import html
 import json
@@ -21,11 +23,11 @@ SITE = "https://offdayz.sssuni.com"
 # 影片直接走 GitHub Pages:Worker 不轉送 Range,iPhone Safari 會播不到
 VIDEO = "https://sssunwl.github.io/offdayz"
 SERIES = {"walk": "實地走一趟", "leave": "請假攻略", "idea": "想去的地方"}
-NUM = "①②③④"
+NUM = "①②③④⑤⑥⑦⑧⑨"
 e = html.escape
 
 # ---------- 匯入 ----------
-DROP = re.compile(r"^(#|💾|👉|收藏起來|存起來|你的 Bucket List|每段假的日期和訂票連結)")
+DROP = re.compile(r"^(#|💾|👉|收藏|存起來|你的 Bucket List|每段假的日期和訂票連結)")
 
 
 def clean(caption, replace):
@@ -55,13 +57,17 @@ def webp(src, dst, width):
     subprocess.run(["cwebp", "-quiet", "-q", "80", "-resize", str(width), "0", str(src), "-o", str(dst)], check=True)
 
 
-def do_import():
+def do_import(force=()):
+    old = json.loads(DATA.read_text())["stories"] if DATA.exists() else []
+    have = {s["slug"] for s in old} - set(force)
     sona = pathlib.Path(os.environ.get("SONA_DIR", ROOT.parents[2] / "SonaSNS-Platform"))
     base = sona / "brands" / "OFFDAYZ"
     drafts = base / "drafts"
     posts = {p["permalink"].rstrip("/").split("/")[-1]: p for p in json.loads((base / "organic/posts.json").read_text())}
     out = []
     for s in json.loads((ROOT / "tools/stories.json").read_text())["stories"]:
+        if s["slug"] in have:
+            continue
         missing = [c for c in s["posts"] if c not in posts]
         if missing:
             sys.exit(f"{s['slug']}:IG 還沒發佈或還沒抓到 {missing}")
@@ -83,11 +89,17 @@ def do_import():
         keep = {k: s[k] for k in ("slug", "title", "series", "place", "no", "until", "links", "sources") if k in s}
         out.append({**keep, "date": min(p["published_at"] for p in ig)[:10], "lead": lead, "body": body, "slides": n,
                     "reel": "reel" in s, "ig": [["Reel" if p["type"] == "REELS" else "圖文", p["permalink"]] for p in ig]})
-    DATA.write_text(json.dumps({"stories": out}, ensure_ascii=False, indent=1) + "\n")
+    new = {s["slug"]: s for s in out}
+    save([new.pop(s["slug"], s) for s in old], list(new.values()))
+
+
+def save(old, new=()):
+    """新的放最前面。"""
+    DATA.write_text(json.dumps({"stories": [*new, *old]}, ensure_ascii=False, indent=1) + "\n")
 
 
 # ---------- 內文 ----------
-EMOJI = re.compile("^[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]+\\s*")
+EMOJI = re.compile("^[\U0001F000-\U0001FAFF\u2300-\u23FF\u2600-\u27BF\uFE0F]+\\s*")
 
 
 def bold(t, sep="｜"):
@@ -111,13 +123,15 @@ def render(body):
             follow = i + 1 < len(lines)
             if l[0] == "・":
                 items.append(bold(l[1:]) if "｜" in l else bold(l[1:], "："))
+            elif l[0] in NUM and "｜" not in l and (not follow or lines[i + 1][0] in NUM or i and lines[i - 1][0] in NUM):
+                items.append(f'<span class="st-n">{NUM.index(l[0]) + 1}</span> {bold(l[1:].strip(), "：")}')
             elif l[0] in NUM:
                 flush()
                 head, _, rest = l[1:].strip().partition("：")
                 out.append(f'<h2><span class="st-n">{NUM.index(l[0]) + 1}</span>{e(head)}</h2>')
                 if rest:
                     out.append(f"<p>{e(rest)}</p>")
-            elif i == 0 and follow and (l.endswith("：") or lines[1][0] == "・" or (EMOJI.match(l) and "｜" not in l)):
+            elif i == 0 and follow and (listy and len(l) <= 12 or l.endswith("：") or lines[1][0] == "・" or (EMOJI.match(l) and "｜" not in l and not EMOJI.match(lines[1]))):
                 out.append(f"<h2>{e(EMOJI.sub('', l).rstrip('：'))}</h2>")
             elif listy:
                 items.append(e(l))
@@ -196,7 +210,15 @@ def mast(up, right):
 <div class="dateline"><span>旅行筆記</span><span>{right}</span></div>"""
 
 
-def story_page(s):
+def related(s, stories):
+    """沒有手動指定時,接同地點的其他筆記。"""
+    if s.get("links"):
+        return s["links"]
+    same = [o for o in stories if o["slug"] != s["slug"] and o["place"] == s["place"]]
+    return [[f"../{o['slug']}/", o["title"]] for o in same[:3]]
+
+
+def story_page(s, stories):
     slug, title, until, n = s["slug"], e(s["title"]), s.get("until"), s["slides"]
     facts = [("系列", series(s)), ("適用" if s["series"] == "leave" else "地點", s["place"]), ("發佈", s["date"].replace("-", "."))]
     if until:
@@ -208,7 +230,7 @@ def story_page(s):
     if n:
         pics = "".join(f'<a href="{i}.webp" target="_blank" rel="noopener"><img src="{i}.webp" alt="{title}，圖卡 {i}／{n}" width="1080" height="1350" loading="lazy" decoding="async"></a>' for i in range(1, n + 1))
         slides = f'<section class="feature-sheet kraft"><div class="section-head"><h2 class="mag-heading">圖卡 <i>Cards</i></h2></div><p class="sheet-lead">點開看大圖，方便存進手機。</p><div class="st-slides" tabindex="0" role="group" aria-label="圖卡，可左右滑動">{pics}</div></section>'
-    links = "".join(f'<a class="toc-row" href="{e(u)}"><span><b>{e(t)}</b></span><span class="toc-dots"></span><strong>→</strong></a>' for u, t in s["links"])
+    links = "".join(f'<a class="toc-row" href="{e(u)}"><span><b>{e(t)}</b></span><span class="toc-dots"></span><strong>→</strong></a>' for u, t in related(s, stories))
     src = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, u in s["sources"])
     src = f'<div class="st-src"><h2>資料來源</h2><ul>{src}</ul></div>' if src else ""
     ig = "".join(f'<a class="st-ig" href="{e(u)}" target="_blank" rel="noopener">在 Instagram 看{" " + k if k == "Reel" else k} →</a>' for k, u in s["ig"])
@@ -235,7 +257,7 @@ def build():
     stories = json.loads(DATA.read_text())["stories"]
     root = DOCS / "stories"
     for s in stories:
-        (root / s["slug"] / "index.html").write_text(story_page(s))
+        (root / s["slug"] / "index.html").write_text(story_page(s, stories))
     chips = '<button type="button" class="on" data-f="all" aria-pressed="true">全部</button>' + "".join(
         f'<button type="button" data-f="{k}" aria-pressed="false">{v}</button>' for k, v in SERIES.items())
     main = f"""<div class="cover-wrap feature-wrap"><span class="paper-tape" aria-hidden="true"></span><div class="column-masthead">
@@ -261,5 +283,5 @@ def build():
 
 if __name__ == "__main__":
     if "--import" in sys.argv:
-        do_import()
+        do_import(sys.argv[sys.argv.index("--import") + 1:])
     build()
