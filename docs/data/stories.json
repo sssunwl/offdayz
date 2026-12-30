@@ -1,6 +1,36 @@
 {
  "stories": [
   {
+   "series": "walk",
+   "sources": [
+    [
+     "萬豪官網：餐廳名稱、早餐／Blind Tiger 時間、Blind Tiger 在頂樓",
+     "https://www.marriott.com/en-gb/hotels/mfmwh-w-macau-studio-city/dining/"
+    ],
+    [
+     "萬豪官網：557 間客房、37 平方米起、電話",
+     "https://www.marriott.com/en-us/hotels/mfmwh-w-macau-studio-city/rooms/"
+    ]
+   ],
+   "slug": "wmacau-room",
+   "title": "澳門 W 酒店（房間篇）",
+   "place": "澳門",
+   "links": [],
+   "date": "2026-12-30",
+   "lead": "澳門新濠影滙 W 酒店房間篇，浴缸就在落地窗旁邊。",
+   "body": "🛏 房間\n・房型是 Cool Corner 轉角房，睡房和浴室都有落地窗\n・我們因為慶祝紀念日獲酒店升級到這款房，升級要看當日空房\n・進門先看到整面窗\n・燈掣和插座都在床頭\n・膠囊咖啡機、浴袍、拖鞋、風筒房間都有\n・藍罐裝的水、咖啡和茶免費\n・迷你吧其他東西要收費，零食由 28 起（2026 年 12 月價目單），拿之前先看清楚\n\n🛁 浴室\n白天陽光直入，拍浴缸最清楚。入黑亮燈後，記得先拉窗簾。\n\n🚌 由港珠澳大橋澳門口岸去\n・在口岸外的酒店接駁車站，找「新濠影滙」免費接駁車\n・W 酒店在第 2 站「新濠影滙穿梭巴士大堂」下車；第 1 站是巨星滙和明星滙\n・入住和退房時間，訂房時先看清楚\n\n班次和入住安排以酒店公布為準。",
+   "slides": 5,
+   "reel": false,
+   "ig": [
+    [
+     "圖文",
+     "https://www.instagram.com/p/DhjvtM2lZaw/"
+    ]
+   ],
+   "auto": true,
+   "no": "07"
+  },
+  {
    "slug": "macau-xmas-2026",
    "title": "澳門聖誕最後幾天，先看截止日",
    "series": "walk",
